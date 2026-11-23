@@ -69,6 +69,8 @@ Menu
 
 
 [FR](https://jibaya.tn/ "FR")
+## Notes communes N° 9,10 et 11 de 2026
+[ En savoir plus ](https://jibaya.tn/ar/docs/note-commune-n01-2026/)
 ## Création d'un nouveau bureau de contrôle des impôts à Aïn Zaghouan
 [ En savoir plus ](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
 ## Nouveau !
@@ -81,6 +83,8 @@ Menu
 [ En savoir plus ](https://jibaya.tn/blog/avis-la-dgi-informe/)
 ## Notes communes N° 9,10 et 11 de 2026
 [ En savoir plus ](https://jibaya.tn/ar/docs/note-commune-n01-2026/)
+## Création d'un nouveau bureau de contrôle des impôts à Aïn Zaghouan
+[ En savoir plus ](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
 ## Bienvenue dans le portail de l'administration fiscale tunisienne
 ## Choisissez l'espace qui vous convient
 ## Espace particulier
@@ -110,6 +114,11 @@ En vertu d’une décision émise par la ministre des Finances...
 [→](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
 Load More
 [VOIR TOUS LES ARTICLES ->](https://jibaya.tn/actualites/)
+[ ](http://www.registre.finances.gov.tn/)
+[ ](http://www.gbo.tn/)
+[ ](https://www.douane.gov.tn/)
+[ ](https://www.registre-entreprises.tn/rne-public/#/)
+[ ](https://www.autoentrepreneur.tn/public/home)
 [ ](http://www.cimf.tn/)
 [ ](http://www.finances.gov.tn/fr)
 [ ](http://www.registre.finances.gov.tn/)
@@ -117,6 +126,11 @@ Load More
 [ ](https://www.douane.gov.tn/)
 [ ](https://www.registre-entreprises.tn/rne-public/#/)
 [ ](https://www.autoentrepreneur.tn/public/home)
+[ ](http://www.cimf.tn/)
+[ ](http://www.finances.gov.tn/fr)
+[ ](http://www.registre.finances.gov.tn/)
+[ ](http://www.gbo.tn/)
+[ ](https://www.douane.gov.tn/)
 ![](https://jibaya.tn/wp-content/uploads/2023/03/logo-jibaya-white-01.png)
 ## Accès rapide
   * [ Actualités et communiqués ](https://jibaya.tn/actualites/)

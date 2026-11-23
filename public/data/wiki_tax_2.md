@@ -101,30 +101,24 @@ Constitutional monarchy
 under French protection
 Bey
 •
-1859–1882
-(first)
+1859–1882 (first)
 Muhammad III
 •
-1943–1956
-(last)
+1943–1956 (last)
 Muhammad VIII
 Prime Minister
 •
-1881–1882
-(first)
+1881–1882 (first)
 Mohamed Khaznadar
 •
-1954–1956
-(last)
+1954–1956 (last)
 Tahar Ben Ammar
 Resident-General
 •
-1885–1886
-(first)
+1885–1886 (first)
 Paul Cambon
 •
-1955–1956
-(last)
+1955–1956 (last)
 Roger Seydoux
 [
 a
@@ -1840,7 +1834,7 @@ Yale LUX
 /
 36.8333; 10.1500
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=French_protectorate_of_Tunisia&oldid=1385125759
+https://en.wikipedia.org/w/index.php?title=French_protectorate_of_Tunisia&oldid=1387101256
 "
 Categories
 :

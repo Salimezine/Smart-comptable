@@ -3329,7 +3329,7 @@ fʁɑ̃sɛːz
 ]
 ), written as
 Académie française
-in French , also colloquially known as the
+in French, also colloquially known as the
 French Academy
 in English, is the principal
 French
@@ -3630,7 +3630,7 @@ Voltaire
 ;
 Montesquieu
 ;
-Victor Hu
+Victor Hug
 
 ---
 
@@ -3780,7 +3780,7 @@ fʁɑ̃sɛːz
 ]
 ), written as
 Académie française
-in French , also colloquially known as the
+in French, also colloquially known as the
 French Academy
 in English, is the principal
 French
@@ -4081,4 +4081,4 @@ Voltaire
 ;
 Montesquieu
 ;
-Victor Hu
+Victor Hug

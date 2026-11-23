@@ -1205,7 +1205,9 @@ Tunisian Arabic
 is the most spoken language, and
 French
 serves as an administrative and educational language in some contexts, but has no official status.
-Beginning in early antiquity, Tunisia was inhabited by the indigenous Numidian people who were later subsumed by the Amazighs or
+Beginning in early
+antiquity
+, Tunisia was inhabited by the indigenous Numidian people who were later subsumed by the Amazighs or
 Berbers
 .
 [
@@ -1241,6 +1243,10 @@ settled with their tribes and families
 Islam
 and
 Arab culture
+. A large battle in 702 against the army led by the  Berber Princess Kahina accelerated the demise of the Berbers and their eventual conversion to Islam
+[
+28
+]
 . A later large-scale
 Arab migration
 of
@@ -1251,7 +1257,7 @@ tribes in the 11th-12th centuries accelerated this process. By around the 15th c
 Arabised
 .
 [
-28
+29
 ]
 Then, in 1546, the
 Ottoman Empire
@@ -1274,11 +1280,11 @@ movement across the region. Free multiparty parliamentary
 elections
 were held shortly thereafter; the country again voted for parliament on 26 October 2014,
 [
-29
+30
 ]
 and for president on 23 November 2014.
 [
-30
+31
 ]
 From 2014 to 2020, it was considered the only democratic state in the
 Arab world
@@ -1286,7 +1292,7 @@ Arab world
 The Economist Democracy Index
 .
 [
-31
+32
 ]
 [
 d
@@ -1299,13 +1305,13 @@ Kais Saied
 hybrid regime
 in 2022
 [
-32
+33
 ]
 and as of 2025 it no longer has free and fair elections according to
 Freedom House
 .
 [
-33
+34
 ]
 It is one of the few countries in Africa ranking high on the
 Human Development Index
@@ -1338,10 +1344,10 @@ and
 Italy
 ,
 [
-34
+35
 ]
 [
-35
+36
 ]
 due to their geographical proximity. Tunisia also has an
 association agreement
@@ -1369,10 +1375,10 @@ French
 Tunisie
 ,
 [
-36
+37
 ]
 [
-37
+38
 ]
 in turn generally associated with the
 Berber
@@ -1382,36 +1388,28 @@ root
 tns
 , which means "to lay down" or "encampment".
 [
-38
+39
 ]
 It is sometimes also associated with the
 Carthage goddess
 Tanith
 (or Tunit),
 [
-36
+37
 ]
-[
-39
-]
-and the ancient city of Tynes.
 [
 40
 ]
+and the ancient city of Tynes.
 [
 41
 ]
+[
+42
+]
 The French derivative
 Tunisie
-was adopted in some European languages with slight modifications, introducing a distinctive name to designate the country. Other languages have left the name untouched, such as the
-Russian
-Туни́с
-(
-Tunís
-) and
-Spanish
-Túnez
-. In th
+was adopted in some European languages with slight modifications, intr
 
 ---
 

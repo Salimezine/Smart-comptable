@@ -1233,9 +1233,9 @@ Hussein I
 Last
 monarch
 Muhammad VIII
-Formation
+Formed
 15 July 1705
-Abolition
+Abolished
 20 March 1956
 Residence
 Beylical Palace of Bardo
@@ -1326,4 +1326,4 @@ edit
 The Tunisian parliament was called the
 Supreme Council
 (
-Arab
+Arabic
