@@ -51,8 +51,8 @@ This page is always in light mode.
 
 
 The internet is changing. 
-November 23: An important update for readers in the United States. 
-Thank you for visiting Wikipedia this Monday, November 23. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can. 
+November 30: An important update for readers in the United States. 
+Thank you for visiting Wikipedia this Monday, November 30. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can. 
 Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need. 
 Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you. 
 **Please select an amount ( USD)**. The average donation in the United States is around $13. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.
@@ -420,9 +420,9 @@ General
   * [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Tunisia "List of all English Wikipedia pages containing links to this page \[alt-j\]")
   * [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Tunisia "Recent changes in pages linked from this page \[alt-k\]")
   * [Upload file](https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard "Upload files \[alt-u\]")
-  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1386700637 "Permanent link to this revision of this page")
+  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1388438733 "Permanent link to this revision of this page")
   * [Page information](https://en.wikipedia.org/w/index.php?title=Tunisia&action=info "More information about this page")
-  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tunisia&id=1386700637&wpFormIdentifier=titleform "Information on how to cite this page")
+  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tunisia&id=1388438733&wpFormIdentifier=titleform "Information on how to cite this page")
   * [Get shortened URL](https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTunisia)
   * [Switch to legacy parser](https://en.wikipedia.org/w/index.php?title=Tunisia&useparsoid=0)
   * [Expand all](https://en.wikipedia.org/wiki/Tunisia "Expand all collapsible elements on the current page")
@@ -918,7 +918,7 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
   112. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-117 "Jump up") "Interim President Announces Election of National Constituent Assembly on July 24". _Tunis Afrique Presse_. 3 March 2011.
   113. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-118 "Jump up") "Tunisian PM Announces October Date for Elections". _BBC Monitoring Middle East_. 9 June 2011.
   114. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-119 "Jump up") El Amrani, Issandr; Lindsey, Ursula (8 November 2011). ["Tunisia Moves to the Next Stage"](https://web.archive.org/web/20180915101944/https://www.merip.org/mero/mero110811). _Middle East Report_. [Middle East Research and Information Project](https://en.wikipedia.org/wiki/Middle_East_Research_and_Information_Project "Middle East Research and Information Project"). Archived from [the original](http://merip.org/mero/mero110811) on 15 September 2018. Retrieved 1 January 2019.
-  115. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-120 "Jump up") Zavis, Alexandra (13 December 2011). ["Former dissident sworn in as Tunisia's president"](http://latimesblogs.latimes.com/world_now/2011/12/tunisia-president-moncef-marzouki.html). _Los Angeles Times_. Retrieved 13 December 2011.
+  115. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-120 "Jump up") Zavis, Alexandra (13 December 2011). ["Former dissident sworn in as Tunisia's president"](https://www.latimes.com/archives/blogs/world-now/story/2011-12-13/former-dissident-sworn-in-as-tunisias-president). _Los Angeles Times_. [Archived](https://web.archive.org/web/20120108161629/http://latimesblogs.latimes.com/world_now/2011/12/tunisia-president-moncef-marzouki.html) from the original on 8 January 2012. Retrieved 13 December 2011.
   116. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-121 "Jump up") ["Tunisia's constitution will not be based on Sharia: Islamist party"](http://www.alarabiya.net/articles/2012/03/27/203529.html). Al Arabiya. 27 March 2012. Retrieved 18 February 2013.
   117. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-122 "Jump up") Fleishman, Jeffrey (6 February 2013). ["Tunisian opposition leader Chokri Belaid shot dead outside his home"](https://www.latimes.com/news/la-fg-wn-tunisian-leader-assassinated-20130206,0,4371497.story). _Los Angeles Times_. Retrieved 18 February 2013.
   118. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-123 "Jump up") ["Tunisia launches Truth and Dignity Commission"](https://web.archive.org/web/20190401030751/https://www.undp.org/content/undp/en/home/presscenter/articles/2014/06/09/tunisia-launches-truth-and-dignity-commission.html). _UNDP_. 9 June 2014. Archived from [the original](http://www.undp.org/content/undp/en/home/presscenter/articles/2014/06/09/tunisia-launches-truth-and-dignity-commission.html) on 1 April 2019. Retrieved 22 December 2016.
@@ -1155,7 +1155,7 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
 | --- |  
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WMA_button2b.png/20px-WMA_button2b.png) WikiMiniAtlas
 [34°N 9°E﻿ / ﻿34°N 9°E﻿ / 34; 9](https://geohack.toolforge.org/geohack.php?pagename=Tunisia&params=34_N_9_E_scale:5000000)
-Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1386700637](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1386700637)"
+Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1388438733](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1388438733)"
 [Categories](https://en.wikipedia.org/wiki/Help:Category "Help:Category"): 
   * [Tunisia](https://en.wikipedia.org/wiki/Category:Tunisia "Category:Tunisia")
   * [1956 establishments in Tunisia](https://en.wikipedia.org/wiki/Category:1956_establishments_in_Tunisia "Category:1956 establishments in Tunisia")
@@ -1215,7 +1215,7 @@ Hidden categories:
   * [Coordinates on Wikidata](https://en.wikipedia.org/wiki/Category:Coordinates_on_Wikidata "Category:Coordinates on Wikidata")
 
 
-  * This page was last edited on 20 November 2026, at 01:39 (UTC).
+  * This page was last edited on 28 November 2026, at 05:26 (UTC).
   * Page was rendered with [Parsoid](https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid "mw:Special:MyLanguage/Parsoid").
   * Text is available under the [Creative Commons Attribution-ShareAlike 4.0 License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License); additional terms may apply. By using this site, you agree to the [Terms of Use](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use) and [Privacy Policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy). Wikipedia® is a registered trademark of the [Wikimedia Foundation, Inc.](https://wikimediafoundation.org/), a non-profit organization.
 

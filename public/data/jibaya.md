@@ -69,8 +69,6 @@ Menu
 
 
 [FR](https://jibaya.tn/ "FR")
-## Notes communes N° 9,10 et 11 de 2026
-[ En savoir plus ](https://jibaya.tn/ar/docs/note-commune-n01-2026/)
 ## Création d'un nouveau bureau de contrôle des impôts à Aïn Zaghouan
 [ En savoir plus ](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
 ## Nouveau !
@@ -83,8 +81,6 @@ Menu
 [ En savoir plus ](https://jibaya.tn/blog/avis-la-dgi-informe/)
 ## Notes communes N° 9,10 et 11 de 2026
 [ En savoir plus ](https://jibaya.tn/ar/docs/note-commune-n01-2026/)
-## Création d'un nouveau bureau de contrôle des impôts à Aïn Zaghouan
-[ En savoir plus ](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
 ## Bienvenue dans le portail de l'administration fiscale tunisienne
 ## Choisissez l'espace qui vous convient
 ## Espace particulier
@@ -97,6 +93,11 @@ Bienvenue dans votre espace professionnel ! Déclarez vos revenus, gérez vos ob
 ![](https://jibaya.tn/wp-content/uploads/2023/12/7-1.png)
 ![](https://jibaya.tn/wp-content/uploads/2024/01/WhatsApp-Image-2024-01-23-at-11.14.39-AM.jpeg)
 ## Actualités et communiqués 
+[](https://jibaya.tn/blog/avis-depot-des-declarations-pays-par-pays/)
+## [Avis: Dépot des declarations pays par pays](https://jibaya.tn/blog/avis-depot-des-declarations-pays-par-pays/ "Avis: Dépot des declarations pays par pays")
+26/11/2026
+Le Ministère des Finances informe les entreprises établies en Tunisie soumises...
+[→](https://jibaya.tn/blog/avis-depot-des-declarations-pays-par-pays/)
 [](https://jibaya.tn/blog/la-fiscalite-10-10-une-realisation-educative-et-fiscale-record-qui-ancre-la-culture-citoyenne-chez-plus-de-20-000-eleves-tunisiens/)
 ## [La Fiscalité 10/10 » : Une réalisation éducative et fiscale record qui ancre la culture citoyenne chez plus de 20 000 élèves tunisiens](https://jibaya.tn/blog/la-fiscalite-10-10-une-realisation-educative-et-fiscale-record-qui-ancre-la-culture-citoyenne-chez-plus-de-20-000-eleves-tunisiens/ "La Fiscalité 10/10 » : Une réalisation éducative et fiscale record qui ancre la culture citoyenne chez plus de 20 000 élèves tunisiens")
 11/11/2026
@@ -107,18 +108,8 @@ La Direction Générale des Impôts (DGI), en étroite collaboration avec...
 30/10/2026
 À l’instar des éditions précédentes, la Direction Générale des Impôts...
 [→](https://jibaya.tn/blog/la-direction-generale-des-impots-participe-a-la-16e-edition-du-siat-2026/)
-[](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
-## [Création d’un nouveau bureau de contrôle des impôts à Aïn Zaghouan](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/ "Création d’un nouveau bureau de contrôle des impôts à Aïn Zaghouan")
-07/10/2026
-En vertu d’une décision émise par la ministre des Finances...
-[→](https://jibaya.tn/blog/creation-dun-nouveau-bureau-de-controle-des-impots-a-ain-zaghouan/)
 Load More
 [VOIR TOUS LES ARTICLES ->](https://jibaya.tn/actualites/)
-[ ](http://www.registre.finances.gov.tn/)
-[ ](http://www.gbo.tn/)
-[ ](https://www.douane.gov.tn/)
-[ ](https://www.registre-entreprises.tn/rne-public/#/)
-[ ](https://www.autoentrepreneur.tn/public/home)
 [ ](http://www.cimf.tn/)
 [ ](http://www.finances.gov.tn/fr)
 [ ](http://www.registre.finances.gov.tn/)
@@ -126,11 +117,6 @@ Load More
 [ ](https://www.douane.gov.tn/)
 [ ](https://www.registre-entreprises.tn/rne-public/#/)
 [ ](https://www.autoentrepreneur.tn/public/home)
-[ ](http://www.cimf.tn/)
-[ ](http://www.finances.gov.tn/fr)
-[ ](http://www.registre.finances.gov.tn/)
-[ ](http://www.gbo.tn/)
-[ ](https://www.douane.gov.tn/)
 ![](https://jibaya.tn/wp-content/uploads/2023/03/logo-jibaya-white-01.png)
 ## Accès rapide
   * [ Actualités et communiqués ](https://jibaya.tn/actualites/)

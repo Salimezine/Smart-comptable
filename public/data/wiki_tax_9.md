@@ -658,7 +658,9 @@ Deadweight loss
 [
 edit
 ]
-The incidence of VAT may not fall entirely on consumers as traders tend to absorb VAT so as to maintain sales volumes. Conversely, not all cuts in VAT are passed on in lower prices. VAT consequently leads to a deadweight loss if cutting prices pushes a business below the margin of profitability. The effect can be seen when VAT is cut or abolished. Sweden reduced VAT on restaurant meals from 25% to 12%, creating 11,000 additional jobs.
+The incidence of VAT may not fall entirely on consumers as traders tend to absorb VAT so as to maintain sales volumes. Conversely, not all cuts in VAT are passed on in lower prices. VAT consequently leads to a
+deadweight loss
+if cutting prices pushes a business below the margin of profitability. The effect can be seen when VAT is cut or abolished. Sweden reduced VAT on restaurant meals from 25% to 12%, creating 11,000 additional jobs.
 [
 21
 ]
@@ -4837,7 +4839,7 @@ Israel
 Other
 Yale LUX
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=Value-added_tax&oldid=1385039791
+https://en.wikipedia.org/w/index.php?title=Value-added_tax&oldid=1388872606
 "
 Categories
 :
@@ -4895,7 +4897,7 @@ Jump to content
 Search
 Search
 Tax
-145 languages
+146 languages
 Acèh
 Afrikaans
 Alemannisch
@@ -4975,6 +4977,7 @@ Kernowek
 Кыргызча
 Latina
 Lëtzebuergesch
+Лезги
 Limburgs
 Ladin
 ລາວ
@@ -5574,7 +5577,7 @@ Obsolete forms of taxation include:
 [
 citation needed
 ]
-In monetary economies prior to fi
+In monetary economies prior
 
 ---
 
@@ -5583,7 +5586,7 @@ Jump to content
 Search
 Search
 Fiscal policy
-63 languages
+64 languages
 العربية
 Azərbaycanca
 Беларуская
@@ -5647,6 +5650,7 @@ Winaray
 吴语
 粵語
 中文
+IsiZulu
 Edit links
 From Wikipedia, the free encyclopedia
 Use of government revenue collection and expenditure to influence a country's economy
@@ -6086,8 +6090,7 @@ Contractionary fiscal policy
 , on the other hand, is a measure to increase tax rates and decrease government spending. It occurs when government deficit spending is lower than usual. This has the potential to slow economic growth if inflation, which was caused by a significant increase in aggregate demand and the supply of money, is excessive. By reducing the economy's amount of aggregate income, the available amount for consumers to spend is also reduced. So, contractionary fiscal policy measures are employed when unsustainable growth takes place, leading to inflation, high prices of investment,
 recession
 and
-unemployment
-abo
+unemploy
 
 ---
 

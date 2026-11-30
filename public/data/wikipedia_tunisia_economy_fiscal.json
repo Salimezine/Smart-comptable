@@ -1,9 +1,9 @@
 {
   "source": "wikipedia_tunisia_economy",
-  "crawled_at": "2026-11-23",
+  "crawled_at": "2026-11-30",
   "taux": {
     "rs": {
-      "taux": "2%, 100%, 2%, 15%, 32%",
+      "taux": "8%, 3%, 3%, 2.5%, 2.1%",
       "label": "Retenues à la source",
       "type": "rs"
     }

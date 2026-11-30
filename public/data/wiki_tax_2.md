@@ -1834,7 +1834,7 @@ Yale LUX
 /
 36.8333; 10.1500
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=French_protectorate_of_Tunisia&oldid=1387101256
+https://en.wikipedia.org/w/index.php?title=French_protectorate_of_Tunisia&oldid=1387868261
 "
 Categories
 :

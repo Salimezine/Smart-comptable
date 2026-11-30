@@ -3375,23 +3375,6 @@ elected by the members of the
 Académie
 itself
 . Academicians normally hold office for life, but they may resign or be dismissed for misconduct.
-Philippe Pétain
-, named
-Marshal of France
-after the
-Battle of Verdun
-of
-World War I
-, was elected to the
-Académie
-in 1931 and, after his governorship of
-Vichy France
-in
-World War II
-, was forced to resign his seat in 1945.
-[
-3
-]
 History
 [
 edit
@@ -3432,7 +3415,7 @@ Italian
 Vocabolario
 in 1612.
 [
-4
+3
 ]
 During the
 French Revolution
@@ -3623,14 +3606,32 @@ of
 Senegal
 , was also the first African elected.
 [
-5
+4
 ]
 Other famous members have included:
 Voltaire
 ;
 Montesquieu
 ;
-Victor Hug
+Victor Hugo
+;
+Alexandre Dumas, fils
+;
+Émile Littré
+;
+Louis Pasteur
+;
+Louis de Broglie
+; and
+Henri Poincaré
+.
+[
+citation needed
+]
+Many notable French writers have not become members of the
+Académie Française
+. In 1855, the writer
+Arsène Hou
 
 ---
 
@@ -3826,23 +3827,6 @@ elected by the members of the
 Académie
 itself
 . Academicians normally hold office for life, but they may resign or be dismissed for misconduct.
-Philippe Pétain
-, named
-Marshal of France
-after the
-Battle of Verdun
-of
-World War I
-, was elected to the
-Académie
-in 1931 and, after his governorship of
-Vichy France
-in
-World War II
-, was forced to resign his seat in 1945.
-[
-3
-]
 History
 [
 edit
@@ -3883,7 +3867,7 @@ Italian
 Vocabolario
 in 1612.
 [
-4
+3
 ]
 During the
 French Revolution
@@ -4074,11 +4058,29 @@ of
 Senegal
 , was also the first African elected.
 [
-5
+4
 ]
 Other famous members have included:
 Voltaire
 ;
 Montesquieu
 ;
-Victor Hug
+Victor Hugo
+;
+Alexandre Dumas, fils
+;
+Émile Littré
+;
+Louis Pasteur
+;
+Louis de Broglie
+; and
+Henri Poincaré
+.
+[
+citation needed
+]
+Many notable French writers have not become members of the
+Académie Française
+. In 1855, the writer
+Arsène Hou
