@@ -2180,15 +2180,7 @@ HMS
 Dido
 , the name of seven British Royal Navy vessels
 Dido (train)
-a train, typically for railway staff, provided on a
-D
-ay
-i
-n,
-d
-ay
-o
-ut basis
+acronym for a train provided on a Day in, day out basis
 Other
 [
 edit
@@ -2211,6 +2203,10 @@ Dido, Texas
 , a ghost town in Tarrant County, Texas
 Dido's problem
 , the isoperimetric problem in mathematics
+Dido, a fictional planet from the 1965
+Doctor Who
+serial
+The Rescue
 See also
 [
 edit
@@ -2227,7 +2223,7 @@ If an
 internal link
 incorrectly led you here, you may wish to change the link to point directly to the intended article.
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=Dido_(disambiguation)&oldid=1333362483
+https://en.wikipedia.org/w/index.php?title=Dido_(disambiguation)&oldid=1389855956
 "
 Categories
 :
@@ -2669,7 +2665,7 @@ Judaism
 ,
 Shia Islam
 , and
-Baha’i
+Baha'i
 )
 [
 18

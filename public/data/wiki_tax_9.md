@@ -1707,7 +1707,7 @@ General Excise Tax
 118
 ]
 Puerto Rico
-replaced its 6% sales tax with a 10.5% VAT beginning 1 April 2016, leaving in place its 1% municipal sales and use tax. Materials imported for manufacturing are exempt.
+had once briefly passed a bill to replace its 6% sales tax with a 10.5% VAT beginning 1 April 2016, leaving in place its 1% municipal sales and use tax. Materials imported for manufacturing were exempt.
 [
 119
 ]
@@ -1716,6 +1716,10 @@ replaced its 6% sales tax with a 10.5% VAT beginning 1 April 2016, leaving in pl
 ]
 [
 121
+]
+However, on 2 May 2016 the House of Representatives voted to repeal the adoption of value added tax (VAT), followed shortly by the Senate on 5 May 2016, before it would have gone into effect. The Legislature decided to continue the existing Sales and Use Taxation (SUT) system instead.
+[
+122
 ]
 Discussions about a federal VAT
 [
@@ -1741,7 +1745,7 @@ border-adjustment tax
 Republican Party
 in 2016.
 [
-122
+123
 ]
 [
 33
@@ -1749,7 +1753,7 @@ in 2016.
 :
 27
 [
-123
+124
 ]
 Vietnam
 [
@@ -1759,7 +1763,7 @@ All organizations and individuals producing and trading VAT taxable goods and se
 Vietnam has three VAT rates: 0 percent, 5 percent and 10 percent. 10 percent is the standard rate.
 A variety of goods and service transactions qualify for VAT exemption.
 [
-124
+125
 ]
 Tax rates
 [
@@ -1787,7 +1791,7 @@ EU VAT Tax Rates
 Country
 Standard rate (current)
 [
-125
+126
 ]
 Reduced rate (current)
 Abbreviation
@@ -1799,7 +1803,7 @@ Austria
 % for rental for the purpose of habitation, food, garbage collection, most transportation, etc.
 13% for plants, live animals and animal food, art, wine (if bought directly from the winemaker), etc.
 [
-126
+127
 ]
 MwSt./USt.
 MehrwertSteuer/UmsatzSteuer
@@ -1807,7 +1811,7 @@ Belgium
 21
 %
 [
-127
+128
 ]
 12
 % or 6% (for food or live necessary consumables) or 0% in some cases
@@ -1835,7 +1839,7 @@ Cyprus
 19
 %
 [
-128
+129
 ]
 5
 % (8% for taxi and bus transportation)
@@ -1845,7 +1849,7 @@ Czech Republic
 21
 %
 [
-129
+130
 ]
 15
 % (food, public transport) or
@@ -1857,7 +1861,7 @@ Denmark
 25
 %
 [
-130
+131
 ]
 0%
 Moms
@@ -1891,7 +1895,7 @@ Germany
 Heligoland
 0%)
 [
-131
+132
 ]
 7
 %
@@ -1905,7 +1909,7 @@ Greece
 24
 %
 [
-132
+133
 ]
 (16% on Aegean islands)
 13
@@ -1917,12 +1921,12 @@ Hungary
 27
 %
 [
-133
+134
 ]
 18
 % (milk and dairy products, cereal products, hotels, tickets to outdoor music events) or 5% (pharmaceutical products, medical equipment, books and periodicals, some meat products, district heating, heating based on renewable sources, live music performance under certain circumstances) or 0% (postal services, medical services, mother's milk, etc.)
 [
-134
+135
 ]
 áfa
 Általános Forgalmi Adó
@@ -1930,7 +1934,7 @@ Ireland
 23
 %
 [
-135
+136
 ]
 13.5
 % or 9.0% or 4.8% or 0%
@@ -1944,7 +1948,7 @@ Italy
 Livigno
 0%)
 [
-136
+137
 ]
 10
 % (hotels, bars, restaurants and other tourism products, certain foodstuffs, plant protection products and special works of building restoration, home-use utilities: electricity, gas used for cooking and water) or 4% (e.g. grocery staples, daily or periodical press and books, works for the elimination of architectural barriers, some kinds of seeds, fertilizers)
@@ -1968,12 +1972,12 @@ Luxembourg
 17
 %
 [
-137
+138
 ]
 14
 % on certain wines, 8% on public utilities, or 3% on books and press, food (including restaurant meals), children's clothing, hotel stays, and public transit
 [
-137
+138
 ]
 TVA
 MwSt./USt
@@ -2002,23 +2006,23 @@ Poland
 23
 %
 [
-128
+129
 ]
 [
-138
+139
 ]
 8
 % for beauty services, renovation and construction services, food services, food, tickets for public transportation (domestic connections).
 5% for food, some agricultural products, medical services, cultural services, sports and recreation services.
 0% for imported goods not covered by customs duties, tickets for public transportation (international connections) and services for repairing, processing or refining raw materials.
 [
-139
-]
-[
 140
 ]
 [
 141
+]
+[
+142
 ]
 PTU
 Podatek od Towarów i Usług
@@ -2026,32 +2030,32 @@ Portugal
 23
 %
 [
-142
+143
 ]
 [
-143
+144
 ]
 22% in
 Madeira
 and 18% in
 Azores
 [
-142
+143
 ]
 [
-143
+144
 ]
 13
 % for processed food, provision of services, and others such as oil and diesel, climate action focused goods and musical instruments and 6% for food products, agricultural services, and other deemed essential products such as farmaceutical products and public transport
 [
-144
+145
 ]
 12% or 5% in Madeira and 9% or 4% in Azores
 [
-142
+143
 ]
 [
-143
+144
 ]
 IVA
 Imposto sobre o Valor Acrescentado
@@ -2059,7 +2063,7 @@ Romania
 19
 %
 [
-145
+146
 ]
 9
 % (food and non-alcoholic drinks) or 5% (buyers of new homes under special conditions)
@@ -2076,7 +2080,7 @@ Slovenia
 22
 %
 [
-146
+147
 ]
 9.5
 %
@@ -2094,15 +2098,15 @@ EU VAT area
 %
 (10% from 1 September 2012
 [
-147
+148
 ]
 )
 or 4%
 [
-136
+137
 ]
 [
-148
+149
 ]
 3% or 0% in Canary Islands
 IVA
@@ -2115,10 +2119,10 @@ Sweden
 12
 % (e.g. food, hotels and restaurants), 6% (e.g. books, passenger transport, cultural events and activities), 0% (e.g. insurance, financial services, health care, dental care, prescription drugs, immovable property)
 [
-149
+150
 ]
 [
-150
+151
 ]
 MOMS
 Mervärdes- och OMSättningsskatt
@@ -2132,7 +2136,7 @@ Reduced rate (current)
 Local name
 Albania
 [
-151
+152
 ]
 20%
 6% (accommodation services) or 0% (postal, medical, dental and welfare services)
@@ -2145,7 +2149,7 @@ TVA = Taxe sur la Valeur Ajoutée
 (الضريبة على القيمة المضافة)
 Andorra
 [
-152
+153
 ]
 4.5%
 1%
@@ -2153,7 +2157,7 @@ IGI =
 Impost General Indirecte
 Angola
 [
-153
+154
 ]
 14%
 5% which applies to the import and supply of certain goods (products of the Basic Basket listed in Annex I of the VAT Code and agricultural inputs)
@@ -2185,10 +2189,10 @@ Azerbaijan
 Əlavə dəyər vergisi
 Bahamas
 [
-154
+155
 ]
 [
-155
+156
 ]
 12%
 12% or 0% (including but not limited to exports of goods or services, services to a foreign going vessel providing international commercial services, consumable goods for commercially scheduled foreign going vessels/aircraft, copyright, etc.)
@@ -2227,7 +2231,7 @@ Porez na dodanu vrijednost
 Botswana
 14%
 [
-156
+157
 ]
 ?
 Brazil
@@ -2314,7 +2318,7 @@ Impuesto sobre Transferencia de Bienes Industrializados y Servicios
 Ecuador
 15%
 [
-157
+158
 ]
 0%
 IVA =
@@ -2334,7 +2338,7 @@ IVA =
 Impuesto sobre el Valor Añadido
 Eswatini
 [
-158
+159
 ]
 15%
 Ethiopia
@@ -2355,7 +2359,7 @@ TVA =
 Taxe sur la Valeur Ajoutée
 Gambia
 [
-159
+160
 ]
 15%
 VAT = Value Added Tax
@@ -2392,7 +2396,7 @@ Haiti
 Honduras
 15% (4% additional on tourism tax)
 [
-160
+161
 ]
 ISV = Impuesto Sobre Ventas
 Iceland
@@ -2411,7 +2415,7 @@ India
 e
 ]
 [
-161
+162
 ]
 18%
 5%
@@ -2419,7 +2423,7 @@ VAT =
 Value Added Tax
 Indonesia
 [
-162
+163
 ]
 12%
 12%, 0% for primary groceries, medical services, financial services, education and also insurance
@@ -2452,7 +2456,7 @@ Ivory Coast
 ?
 Jamaica
 [
-164
+165
 ]
 15%
 GCT =
@@ -2502,7 +2506,7 @@ Lesotho
 ?
 Liechtenstein
 [
-165
+166
 ]
 8.1%
 3.8% (lodging services) or 2.6%
@@ -2524,7 +2528,7 @@ i
 8%
 0% for fresh foods, education, healthcare, land public transportation and medicines. Sales and Services Tax (SST) was reintroduced by the Malaysian Government on 1 September 2018 to replace the Goods and Services Tax (GST) which had only been introduced just over three years before that, on 1 April 2015.
 [
-167
+168
 ]
 SST =
 Sales and Services Tax
@@ -2564,7 +2568,7 @@ TVA =
 Taxa pe Valoarea Adăugată
 Monaco
 [
-168
+169
 ]
 19.6%
 5.6%
@@ -2586,7 +2590,7 @@ TVA = Taxe sur Valeur Ajoutée
 (الضريبة على القيمة المضافة)
 Mozambique
 [
-169
+170
 ]
 16%
 IVA =
@@ -2605,7 +2609,7 @@ New Zealand
 15%
 0% (donated goods and services sold by non-profits, financial services, rental payments for residential properties, supply of fine metals, and penalty interest).
 [
-170
+171
 ]
 GST =
 Goods and Services Tax
@@ -2632,7 +2636,7 @@ Norway
 25%
 15% (food), 12% (public transport, hotel, cinema) and 0% for electric cars (until 2018)
 [
-171
+172
 ]
 MVA =
 Merverdiavgift
@@ -2643,7 +2647,7 @@ moms
 )
 Pakistan
 [
-172
+173
 ]
 18%
 1% or 0%
@@ -2652,7 +2656,7 @@ General Sales Tax
 Palau
 10%
 [
-173
+174
 ]
 PGST =
 Palau Goods & Services Tax
@@ -2697,7 +2701,7 @@ Russia
 20%
 10% (essential food, goods for children and medical products)
 [
-175
+176
 ]
 or 0%
 НДС =
@@ -2735,11 +2739,11 @@ Senegal
 Serbia
 20%
 [
-176
+177
 ]
 10%
 [
-177
+178
 ]
 or 0%
 ПДВ =
@@ -2761,7 +2765,7 @@ South Africa
 15%
 0% on basic foodstuffs such as bread, additionally on goods donated not for gain; goods or services used for educational purposes, such as school computers; membership contributions to an employee organization (such as labour union dues); and rent paid on a house by a renter to a landlord.
 [
-178
+179
 ]
 VAT =
 Valued Added Tax
@@ -2783,7 +2787,7 @@ Hanja
 )
 Sri Lanka
 [
-179
+180
 ]
 18%
 0%
@@ -2796,11 +2800,11 @@ Sudan
 Switzerland
 8.1%
 [
-180
+181
 ]
 3.8% (hotel sector) and 2.6% (essential foodstuff, books, newspapers, medical supplies)
 [
-180
+181
 ]
 MWST =
 Mehrwertsteuer
@@ -2840,7 +2844,7 @@ Trinidad and Tobago
 ?
 Tunisia
 [
-181
+182
 ]
 19%
 TVA =
@@ -2872,7 +2876,7 @@ United Kingdom
 20
 %
 [
-182
+183
 ]
 0% in
 Guernsey
@@ -2898,7 +2902,7 @@ and
 medical supply
 , public transport, children's clothing, books and periodicals. Also 0% for new building construction (but standard rate for building demolition, modifications, renovation etc.)
 [
-183
+184
 ]
 VAT =
 Value Added Tax
@@ -2913,13 +2917,13 @@ Uzbekistan
 QQS = Qoʻshilgan Qiymat Soligʻi
 Vanuatu
 [
-184
+185
 ]
 15%
 ?
 Venezuela
 [
-185
+186
 ]
 16%
 11%
@@ -2940,7 +2944,7 @@ VAT =
 Value Added Tax
 Yemen
 [
-186
+187
 ]
 5%
 آداء على القيمة المضافة
@@ -2963,7 +2967,7 @@ VAT is not implemented in 2 of India's 28 states.
 ↑
 Except Eilat, where VAT is not raised.
 [
-163
+164
 ]
 ↑
 The VAT in Israel is in a state of flux. It was reduced from 18% to 17% in March 2004, to 16.5% in September 2005, then to 15.5% in July 2006. It was then raised back to 16.5% in July 2009, and lowered to the rate of 16% in January 2010. It was then raised again to 17% on 1 September 2012, and once again on 2 June 2013, to 18%. It was reduced from 18% to 17% in October 2015. And finally increased to 18% on 1 January 2025.
@@ -2972,14 +2976,14 @@ The introduction of a goods and sales tax of 3% on 6 May 2008 was to replace rev
 ↑
 In the 2014 Budget, the government announced that GST would be introduced in April 2015. Piped water, power supply (the first 200 units per month for domestic consumers), transportation services, education, and health services are tax-exempt. However, many details have not yet been confirmed.
 [
-166
+167
 ]
 ↑
 The
 President of the Philippines
 has the power to raise the tax to 12% after 1 January 2006. The tax was raised to 12% on 1 February.
 [
-174
+175
 ]
 VAT-free countries and territories
 [
@@ -2991,7 +2995,7 @@ citation needed
 ]
 Country
 [
-187
+188
 ]
 Notes
 Akrotiri and Dhekelia
@@ -4110,6 +4114,11 @@ Bloomberg BNA
 .
 Puerto Rico's adoption of a VAT represents a major shift in tax policy and renders the Commonwealth as the first U.S. jurisdiction to adopt this tax regime.
 ↑
+Puerto Rico Senate Confirms Repeal of VAT.
+Kelvin Adkins-Heljeson. Thomson Reuters. 26 May 2016.
+Archived
+30 March 2017.
+↑
 Ryan Ellis (5 January 2017),
 "Tax Reform, Border Adjustability, and Territoriality: When tax and fiscal policy meets political reality"
 ,
@@ -4839,7 +4848,7 @@ Israel
 Other
 Yale LUX
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=Value-added_tax&oldid=1388872606
+https://en.wikipedia.org/w/index.php?title=Value-added_tax&oldid=1388957072
 "
 Categories
 :

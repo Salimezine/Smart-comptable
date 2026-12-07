@@ -69,7 +69,7 @@ in French
 Click [show] for important translation instructions.
 Consider
 adding a topic
-to this template: there are already 1,466 articles in the
+to this template: there are already 1,484 articles in the
 main category
 , and specifying
 |
@@ -292,26 +292,28 @@ $23.3 billion USD (2024)
 Export goods
 clothing, semi-finished goods and textiles, agricultural products, mechanical goods, phosphates and chemicals, hydrocarbons, electrical equipment
 Main export partners
-European Union
-::.58.88%.!!
-Germany
-:13.68%
+EU
+70.17%
 France
-:12.32%
+23.2%
 Italy
-:11.88%
+16.6%
+Germany
+13.4%
 Spain
-:11.12%
-Portugal
-:10.00%
-Arab League
-::.15.63%
-ASEAN
-:: 4.37%
-China
-:Pr:.4.64% (2025)
+4.75%
+Poland
+1.76%
+United States
+4.69%
+Libya
+3.38%
 United Kingdom
-::.4.36%
+2.79%
+Algeria
+2.34%
+China
+1.80% (2024)
 [
 17
 ]
@@ -323,26 +325,28 @@ $26.4 billion USD (2024)
 Import goods
 textiles, machinery and equipment, hydrocarbons, chemicals, foodstuffs
 Main import partners
-European Union
-::.(60,00%).!!
-Germany
-: 13.33%
+EU
+47.87%
 France
-:13.67%
+12.6%
 Italy
-: 11.35%
+12.3%
+Germany
+7.77%
 Spain
-: 11.55%
-Portugal
-:10.00%.!!
-Arab World
-::12.68%.(40.00%.!!)
+3.93%
+Greece
+1.66%
 China
-:Pr:.12.32%
-ASEAN
-::.11.65%
+11.4%
+Algeria
+7.39%
+Russia
+6.65%
 Turkey
-::.3.35%(2025)
+4.59%
+United States
+2.38% (2024)
 [
 18
 ]
@@ -1930,7 +1934,7 @@ Category
 WikiProject
 Commons
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1387756923
+https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1389642719
 "
 Categories
 :
@@ -2091,7 +2095,7 @@ Unreferenced
 }
 –  typically placed by the code you would see when wikitext (source) editing:
 {{Unreferenced|date=
-November
+December
 2026
 }}
 .
@@ -2131,7 +2135,7 @@ scholar
 ·
 JSTOR
 (
-November 2026
+December 2026
 )
 (
 Learn how and when to remove this message
@@ -2393,7 +2397,7 @@ Unreferenced
 }
 –  typically placed by the code you would see when wikitext (source) editing:
 {{Unreferenced|date=
-November
+December
 2026
 }}
 .
@@ -2433,7 +2437,7 @@ scholar
 ·
 JSTOR
 (
-November 2026
+December 2026
 )
 (
 Learn how and when to remove this message

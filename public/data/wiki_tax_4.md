@@ -2139,7 +2139,7 @@ Judaism
 ,
 Shia Islam
 , and
-Baha’i
+Baha'i
 )
 [
 18
@@ -2742,7 +2742,9 @@ Arab world
 [
 5
 ]
-The Husainid dynasty continued to rule Tunisia, even after the establishment of the French protectorate in 1881, and remained in existence until the republic was declared on 25 July 1957, one year after independence.
+The Husainid dynasty continued to rule Tunisia, even after the establishment of the French protectorate in 1881, and remained in existence until the republic was declared on 25 July 1957, one year after
+independence
+.
 History
 [
 edit

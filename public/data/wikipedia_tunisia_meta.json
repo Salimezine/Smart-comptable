@@ -2,9 +2,9 @@
   "title": "Tunisia - Wikipedia",
   "description": null,
   "url": "https://en.wikipedia.org/wiki/Tunisia",
-  "crawled_at": "2026-11-30",
-  "markdown_length": 330520,
-  "links_found": 1491,
+  "crawled_at": "2026-12-07",
+  "markdown_length": 324088,
+  "links_found": 1482,
   "links": {
     "internal": [
       "https://en.wikipedia.org/wiki/Main_Page",
@@ -23,21 +23,13 @@
       "https://en.wikipedia.org/w/index.php?returnto=Tunisia&title=Special%3ACreateAccount",
       "https://en.wikipedia.org/w/index.php?returnto=Tunisia&title=Special%3AUserLogin",
       "https://en.wikipedia.org/wiki/Tunisia",
-      "https://en.wikipedia.org/wiki/Special:CreateAccount?campaign=wtg-enUS-2025",
       "https://ab.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%B8%D1%81",
       "https://ace.wikipedia.org/wiki/Tunisia",
-      "https://ady.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%B8%D1%81"
+      "https://ady.wikipedia.org/wiki/%D0%A2%D1%83%D0%BD%D0%B8%D1%81",
+      "https://af.wikipedia.org/wiki/Tunisi%C3%AB"
     ],
     "external": [
-      "https://donate.wikimedia.org/?uselang=en&wmf_campaign=en.wikipedia.org&wmf_medium=sidebar&wmf_source=tooltipOnBannerClose",
-      "https://wikimediafoundation.org/give/donor-frequently-asked-questions/",
-      "https://wikimediafoundation.org/give/",
-      "https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en",
-      "https://wikimediafoundation.org/give/manage-your-donation/",
-      "https://foundation.wikimedia.org/wiki/Policy:Donor_SMS_Supplementary_Terms",
-      "https://wikimediafoundation.org/give/donor-advised-funds/",
-      "https://wikimediafoundation.org/give/individual-retirement-account/",
-      "https://wikimediafoundation.org/give/workplace-giving/",
+      "https://donate.wikimedia.org/?uselang=en&wmf_campaign=en.wikipedia.org&wmf_medium=sidebar&wmf_source=donate",
       "https://www.wikidata.org/wiki/Special:EntityPage/Q948",
       "javascript:print();",
       "https://commons.wikimedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3_/_Tunest_/_Tunisie",
@@ -48,7 +40,15 @@
       "https://geohack.toolforge.org/geohack.php?pagename=Tunisia&params=36_49_N_10_11_E_type%3Acity",
       "http://www.anme.nat.tn/index.php?id=3",
       "https://web.archive.org/web/20151021061924/http://www.anme.nat.tn/index.php?id=3",
-      "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/80/Tounes_bel_tounsi.wav/Tounes_bel_tounsi.wav.mp3"
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/80/Tounes_bel_tounsi.wav/Tounes_bel_tounsi.wav.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e9/LL-Q56426_%28ary%29-Fenakhay-%D8%AA%D9%88%D9%86%D8%B3.wav/LL-Q56426_%28ary%29-Fenakhay-%D8%AA%D9%88%D9%86%D8%B3.wav.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/LL-Q150_%28fra%29-GrandCelinien-Tunisie.wav/LL-Q150_%28fra%29-GrandCelinien-Tunisie.wav.mp3",
+      "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/Tounesjmr.wav/Tounesjmr.wav.mp3",
+      "https://web.archive.org/web/20140209234154/http://www.anc.tn/site/main/AR/docs/constit_proj_26012014.pdf",
+      "http://www.anc.tn/site/main/AR/docs/constit_proj_26012014.pdf",
+      "http://www.ethnologue.com/language/aeb",
+      "https://unesdoc.unesco.org/ark:/48223/pf0000212023",
+      "https://www.theguardian.com/news/datablog/2011/apr/15/language-extinct-endangered"
     ]
   }
 }

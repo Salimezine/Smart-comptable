@@ -123,9 +123,9 @@ General
   * [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Economy_of_Tunisia "List of all English Wikipedia pages containing links to this page \[alt-j\]")
   * [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Economy_of_Tunisia "Recent changes in pages linked from this page \[alt-k\]")
   * [Upload file](https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard "Upload files \[alt-u\]")
-  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1387756923 "Permanent link to this revision of this page")
+  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1389642719 "Permanent link to this revision of this page")
   * [Page information](https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&action=info "More information about this page")
-  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Economy_of_Tunisia&id=1387756923&wpFormIdentifier=titleform "Information on how to cite this page")
+  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Economy_of_Tunisia&id=1389642719&wpFormIdentifier=titleform "Information on how to cite this page")
   * [Get shortened URL](https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FEconomy_of_Tunisia)
   * [Switch to legacy parser](https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&useparsoid=0)
   * [Expand all](https://en.wikipedia.org/wiki/Economy_of_Tunisia "Expand all collapsible elements on the current page")
@@ -144,7 +144,7 @@ In other projects
 
 From Wikipedia, the free encyclopedia  
 | ![](https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Ambox_important.svg/40px-Ambox_important.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  |  hide**This article has multiple issues.** Please help **[improve it](https://en.wikipedia.org/wiki/Special:EditPage/Economy_of_Tunisia "Special:EditPage/Economy of Tunisia")** or discuss these issues on the **[talk page](https://en.wikipedia.org/wiki/Talk:Economy_of_Tunisia "Talk:Economy of Tunisia")**. _([Learn how and when to remove these messages](https://en.wikipedia.org/wiki/Help:Maintenance_template_removal "Help:Maintenance template removal"))_  
- | ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ambox_current_red_Asia_Australia.svg/60px-Ambox_current_red_Asia_Australia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  | This article needs to be **updated**. Please help update this article to reflect recent events or newly available information. _( July 2022)_  |  
+ | ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ambox_current_red_Americas.svg/60px-Ambox_current_red_Americas.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  | This article needs to be **updated**. Please help update this article to reflect recent events or newly available information. _( July 2022)_  |  
 | --- | --- |  
 | ![](https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Edit-clear.svg/40px-Edit-clear.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  | This article **has an unclear[citation style](https://en.wikipedia.org/wiki/Wikipedia:Citing_sources#Citation_style "Wikipedia:Citing sources")**. The references used may be made clearer with a different or consistent style of [citation](https://en.wikipedia.org/wiki/Wikipedia:Citing_sources "Wikipedia:Citing sources") and [footnoting](https://en.wikipedia.org/wiki/Help:Footnotes "Help:Footnotes"). _( July 2022)__([Learn how and when to remove this message](https://en.wikipedia.org/wiki/Help:Maintenance_template_removal "Help:Maintenance template removal"))_  |  
 | --- | --- |  
@@ -230,35 +230,33 @@ Economy of Tunisia
 | Exports  |  ![Decrease](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Decrease2.svg/20px-Decrease2.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) $23.3 billion USD (2024)[[17]](https://en.wikipedia.org/wiki/Economy_of_Tunisia#cite_note-OECexport-17)  |  
 | Export goods  | clothing, semi-finished goods and textiles, agricultural products, mechanical goods, phosphates and chemicals, hydrocarbons, electrical equipment  |  
 | Main export partners  | 
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/40px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [European Union](https://en.wikipedia.org/wiki/European_Union "European Union")::.58.88%.!! 
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Germany](https://en.wikipedia.org/wiki/Germany "Germany"):13.68%
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/40px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [France](https://en.wikipedia.org/wiki/France "France"):12.32%
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/40px-Flag_of_Italy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Italy](https://en.wikipedia.org/wiki/Italy "Italy"):11.88%
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/40px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Spain](https://en.wikipedia.org/wiki/Spain "Spain"):11.12%
-    * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/40px-Flag_of_Portugal_%28official%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Portugal](https://en.wikipedia.org/wiki/Portugal "Portugal"):10.00%
-
-
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Flag_of_the_Arab_League.svg/40px-Flag_of_the_Arab_League.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Arab League](https://en.wikipedia.org/wiki/Arab_League "Arab League")::.15.63%
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Infobox_ASEAN_flag.svg/40px-Infobox_ASEAN_flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [ASEAN](https://en.wikipedia.org/wiki/ASEAN "ASEAN"):: 4.37%
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/40px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [China](https://en.wikipedia.org/wiki/China "China"):Pr:.4.64% (2025)
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/40px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom "United Kingdom")::.4.36%[[17]](https://en.wikipedia.org/wiki/Economy_of_Tunisia#cite_note-OECexport-17)
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/40px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [EU](https://en.wikipedia.org/wiki/European_Union "European Union") 70.17% 
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/40px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [France](https://en.wikipedia.org/wiki/France "France") 23.2%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/40px-Flag_of_Italy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Italy](https://en.wikipedia.org/wiki/Italy "Italy") 16.6%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Germany](https://en.wikipedia.org/wiki/Germany "Germany") 13.4%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/40px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Spain](https://en.wikipedia.org/wiki/Spain "Spain") 4.75%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/40px-Flag_of_Poland.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Poland](https://en.wikipedia.org/wiki/Poland "Poland") 1.76%
+  * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/40px-Flag_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [United States](https://en.wikipedia.org/wiki/United_States "United States") 4.69%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/40px-Flag_of_Libya.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Libya](https://en.wikipedia.org/wiki/Libya "Libya") 3.38%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/40px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom "United Kingdom") 2.79%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/40px-Flag_of_Algeria.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Algeria](https://en.wikipedia.org/wiki/Algeria "Algeria") 2.34%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/40px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [China](https://en.wikipedia.org/wiki/China "China") 1.80% (2024)[[17]](https://en.wikipedia.org/wiki/Economy_of_Tunisia#cite_note-OECexport-17)
 
  |  
 | Imports  |  ![Negative increase](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Increase_Negative.svg/20px-Increase_Negative.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) $26.4 billion USD (2024)[[18]](https://en.wikipedia.org/wiki/Economy_of_Tunisia#cite_note-OECimport-18)  |  
 | Import goods  | textiles, machinery and equipment, hydrocarbons, chemicals, foodstuffs  |  
 | Main import partners  | 
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/40px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [European Union](https://en.wikipedia.org/wiki/European_Union "European Union")::.(60,00%).!! 
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Germany](https://en.wikipedia.org/wiki/Germany "Germany"): 13.33%
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/40px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [France](https://en.wikipedia.org/wiki/France "France"):13.67%
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/40px-Flag_of_Italy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Italy](https://en.wikipedia.org/wiki/Italy "Italy"): 11.35%
-    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/40px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Spain](https://en.wikipedia.org/wiki/Spain "Spain"): 11.55%
-    * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/40px-Flag_of_Portugal_%28official%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Portugal](https://en.wikipedia.org/wiki/Portugal "Portugal"):10.00%.!!
-
-
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Flag_of_the_Arab_League.svg/40px-Flag_of_the_Arab_League.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Arab World](https://en.wikipedia.org/wiki/Middle_East_and_North_Africa "Middle East and North Africa")::12.68%.(40.00%.!!)
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/40px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [China](https://en.wikipedia.org/wiki/China "China"):Pr:.12.32%
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Infobox_ASEAN_flag.svg/40px-Infobox_ASEAN_flag.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [ASEAN](https://en.wikipedia.org/wiki/ASEAN "ASEAN")::.11.65%
-  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/40px-Flag_of_Turkey.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Turkey](https://en.wikipedia.org/wiki/Turkey "Turkey")::.3.35%(2025)[[18]](https://en.wikipedia.org/wiki/Economy_of_Tunisia#cite_note-OECimport-18)
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/40px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [EU](https://en.wikipedia.org/wiki/European_Union "European Union") 47.87% 
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/40px-Flag_of_France.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [France](https://en.wikipedia.org/wiki/France "France") 12.6%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/40px-Flag_of_Italy.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Italy](https://en.wikipedia.org/wiki/Italy "Italy") 12.3%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Germany](https://en.wikipedia.org/wiki/Germany "Germany") 7.77%
+    * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/40px-Flag_of_Spain.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Spain](https://en.wikipedia.org/wiki/Spain "Spain") 3.93%
+    * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/40px-Flag_of_Greece.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Greece](https://en.wikipedia.org/wiki/Greece "Greece") 1.66%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/40px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [China](https://en.wikipedia.org/wiki/China "China") 11.4%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/40px-Flag_of_Algeria.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Algeria](https://en.wikipedia.org/wiki/Algeria "Algeria") 7.39%
+  * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/f/f3/Flag_of_Russia.svg/40px-Flag_of_Russia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Russia](https://en.wikipedia.org/wiki/Russia "Russia") 6.65%
+  * ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/40px-Flag_of_Turkey.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [Turkey](https://en.wikipedia.org/wiki/Turkey "Turkey") 4.59%
+  * ![](https://thumb.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/40px-Flag_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) [United States](https://en.wikipedia.org/wiki/United_States "United States") 2.38% (2024)[[18]](https://en.wikipedia.org/wiki/Economy_of_Tunisia#cite_note-OECimport-18)
 
  |  
 |  [FDI](https://en.wikipedia.org/wiki/Foreign_direct_investment "Foreign direct investment") stock  | 
@@ -559,7 +557,7 @@ In 2017, the breakdown by economic sector is as follows:
 
 [Tunisia](https://en.wikipedia.org/wiki/Tunisia "Tunisia") articles  |  
 | --- |  
-Retrieved from "[https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1387756923](https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1387756923)"
+Retrieved from "[https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1389642719](https://en.wikipedia.org/w/index.php?title=Economy_of_Tunisia&oldid=1389642719)"
 [Categories](https://en.wikipedia.org/wiki/Help:Category "Help:Category"): 
   * [African Union member economies](https://en.wikipedia.org/wiki/Category:African_Union_member_economies "Category:African Union member economies")
   * [Economy of Tunisia](https://en.wikipedia.org/wiki/Category:Economy_of_Tunisia "Category:Economy of Tunisia")
@@ -583,7 +581,7 @@ Hidden categories:
   * [Articles with excerpts](https://en.wikipedia.org/wiki/Category:Articles_with_excerpts "Category:Articles with excerpts")
 
 
-  * This page was last edited on 25 November 2026, at 08:49 (UTC).
+  * This page was last edited on 4 December 2026, at 22:03 (UTC).
   * Page was rendered with [Parsoid](https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid "mw:Special:MyLanguage/Parsoid").
   * Text is available under the [Creative Commons Attribution-ShareAlike 4.0 License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License); additional terms may apply. By using this site, you agree to the [Terms of Use](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use) and [Privacy Policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy). Wikipedia® is a registered trademark of the [Wikimedia Foundation, Inc.](https://wikimediafoundation.org/), a non-profit organization.
 

@@ -6480,7 +6480,7 @@ Judaism
 ,
 Shia Islam
 , and
-Baha’i
+Baha'i
 )
 [
 18
@@ -8075,7 +8075,7 @@ Judaism
 ,
 Shia Islam
 , and
-Baha’i
+Baha'i
 )
 [
 18

@@ -40,38 +40,16 @@ Light
 Dark
 
 This page is always in light mode.
-  * [Donate](https://donate.wikimedia.org/?wmf_source=tooltipOnBannerClose&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
   * [Create account](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Tunisia "You are encouraged to create an account and log in; however, it is not mandatory")
   * [Log in](https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Tunisia "You're encouraged to log in; however, it's not mandatory. \[alt-o\]")
 
 
-  * [ Donate](https://donate.wikimedia.org/?wmf_source=tooltipOnBannerClose&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [ Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
   * [ Create account](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Tunisia "You are encouraged to create an account and log in; however, it is not mandatory")
   * [ Log in](https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Tunisia "You're encouraged to log in; however, it's not mandatory. \[alt-o\]")
 
 
-The internet is changing. 
-November 30: An important update for readers in the United States. 
-Thank you for visiting Wikipedia this Monday, November 30. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can. 
-Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads or put knowledge behind a paywall. Wikipedia's here to satisfy your curiosity and give you the facts you need. 
-Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs while keeping Wikipedia free and independent. Please donate today. Thank you. 
-**Please select an amount ( USD)**. The average donation in the United States is around $13. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.
-$3.25 $15 $25 $50 $100 $250 $500 Other 
-Maybe later 
-[Problems donating?](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#problems-donating) | [Frequently asked questions](https://wikimediafoundation.org/give/donor-frequently-asked-questions/) | [Where your donation goes](https://en.wikipedia.org/wiki/Tunisia) | [Other ways to give](https://wikimediafoundation.org/give/#ways-to-give) | [I already donated](https://en.wikipedia.org/wiki/Tunisia)
-We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en) and to sharing your information with the [Wikimedia Foundation](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility) and its service providers in the USA and elsewhere. Donations to the Wikimedia Foundation are likely not tax-deductible outside the USA. We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en). The Wikimedia Foundation is a nonprofit, [tax-exempt organization](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en) and to sharing your information with the Wikimedia Foundation and its service providers in the U.S. and elsewhere. The Wikimedia Foundation is a recognized [public welfare institution (ANBI)](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility). If you make a recurring donation, you will be debited by the Wikimedia Foundation until you notify us to stop. We’ll send you an email which will include a link to [easy cancellation instructions](https://wikimediafoundation.org/give/manage-your-donation/).
-Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate $3.25. 
-No, but maybe later when I have more time Yes, I'll donate $3.25
-Send me an email Send me a text message
-Email address Submit
-Please enter a valid email address i.e. name@domain.com 
-We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en). The Wikimedia Foundation is a nonprofit, [tax-exempt organization](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en) and to sharing your information with the Wikimedia Foundation and its service providers in the U.S. and elsewhere. The Wikimedia Foundation is a recognized [public welfare institution (ANBI)](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en) and to sharing your information with the [Wikimedia Foundation](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility) and its service providers in the USA and elsewhere. Donations to the Wikimedia Foundation are likely not tax-deductible outside the USA.
-Mobile phone number Submit
-Please enter a valid phone number e.g. (201) 555-0123 
-Please check the box to consent to receive messages. 
-By participating, you consent to receive recurring updates through automated text messages from Wikimedia to the phone number you provide. Message frequency varies. For text messages, Msg&Data rates may apply. Text STOP to cancel or HELP for help. [Terms of Service and Privacy Policy.](https://foundation.wikimedia.org/wiki/Policy:Donor_SMS_Supplementary_Terms)
-Thank you! We will send you a reminder. 
-[ ![](https://upload.wikimedia.org/wikipedia/donate/7/73/Badge-daf.png) Donor-Advised Fund (DAF) Unlock tax benefits by directing your donation via your Donor-Advised Fund (DAF) ](https://wikimediafoundation.org/give/donor-advised-funds/) [ ![](https://upload.wikimedia.org/wikipedia/donate/a/ad/Badge-ira.png) Individual Retirement Account (IRA) Qualified Charitable Distributions from a tax efficient eligible IRA ](https://wikimediafoundation.org/give/individual-retirement-account/) [ ![](https://upload.wikimedia.org/wikipedia/donate/d/de/Badge-workplace-giving.png) Workplace Giving Involve your employer and increase the impact of your donation ](https://wikimediafoundation.org/give/workplace-giving/) [ ![](https://upload.wikimedia.org/wikipedia/donate/e/ed/WP20Symbols_MediaWiki.svg) Try Editing Wikipedia Editing Wikipedia is easier than you might think! You will get suggestions and help as you start. ](https://en.wikipedia.org/wiki/Special:CreateAccount?campaign=wtg-enUS-2025)
 ## Contents
 move to sidebar hide
   * [ (Top) ](https://en.wikipedia.org/wiki/Tunisia)
@@ -420,9 +398,9 @@ General
   * [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Tunisia "List of all English Wikipedia pages containing links to this page \[alt-j\]")
   * [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Tunisia "Recent changes in pages linked from this page \[alt-k\]")
   * [Upload file](https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard "Upload files \[alt-u\]")
-  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1388438733 "Permanent link to this revision of this page")
+  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1389249215 "Permanent link to this revision of this page")
   * [Page information](https://en.wikipedia.org/w/index.php?title=Tunisia&action=info "More information about this page")
-  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tunisia&id=1388438733&wpFormIdentifier=titleform "Information on how to cite this page")
+  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tunisia&id=1389249215&wpFormIdentifier=titleform "Information on how to cite this page")
   * [Get shortened URL](https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTunisia)
   * [Switch to legacy parser](https://en.wikipedia.org/w/index.php?title=Tunisia&useparsoid=0)
   * [Expand all](https://en.wikipedia.org/wiki/Tunisia "Expand all collapsible elements on the current page")
@@ -475,7 +453,7 @@ _al-Jumhūriyyah at-Tūnisiyyah_
  |  
 | Religion [[14]](https://en.wikipedia.org/wiki/Tunisia#cite_note-CIA-15)  | 
   * 99% [Sunni Islam](https://en.wikipedia.org/wiki/Islam_in_Tunisia "Islam in Tunisia")
-  * 1% [others](https://en.wikipedia.org/wiki/Demographics_of_Tunisia "Demographics of Tunisia") (incl. [Christians](https://en.wikipedia.org/wiki/Religion_in_Tunisia#Christianity "Religion in Tunisia"), [Judaism](https://en.wikipedia.org/wiki/History_of_the_Jews_in_Tunisia "History of the Jews in Tunisia"), [Shia Islam](https://en.wikipedia.org/wiki/Shia_Islam "Shia Islam"), and [Baha’i](https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith_in_Tunisia "Baháʼí Faith in Tunisia"))[[18]](https://en.wikipedia.org/wiki/Tunisia#cite_note-19)[[19]](https://en.wikipedia.org/wiki/Tunisia#cite_note-20)
+  * 1% [others](https://en.wikipedia.org/wiki/Demographics_of_Tunisia "Demographics of Tunisia") (incl. [Christians](https://en.wikipedia.org/wiki/Religion_in_Tunisia#Christianity "Religion in Tunisia"), [Judaism](https://en.wikipedia.org/wiki/History_of_the_Jews_in_Tunisia "History of the Jews in Tunisia"), [Shia Islam](https://en.wikipedia.org/wiki/Shia_Islam "Shia Islam"), and [Baha'i](https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith_in_Tunisia "Baháʼí Faith in Tunisia"))[[18]](https://en.wikipedia.org/wiki/Tunisia#cite_note-19)[[19]](https://en.wikipedia.org/wiki/Tunisia#cite_note-20)
 
  |  
 | [Demonym](https://en.wikipedia.org/wiki/Demonym "Demonym")  | [Tunisian](https://en.wikipedia.org/wiki/Tunisians "Tunisians")  |  
@@ -1155,7 +1133,7 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
 | --- |  
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WMA_button2b.png/20px-WMA_button2b.png) WikiMiniAtlas
 [34°N 9°E﻿ / ﻿34°N 9°E﻿ / 34; 9](https://geohack.toolforge.org/geohack.php?pagename=Tunisia&params=34_N_9_E_scale:5000000)
-Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1388438733](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1388438733)"
+Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1389249215](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1389249215)"
 [Categories](https://en.wikipedia.org/wiki/Help:Category "Help:Category"): 
   * [Tunisia](https://en.wikipedia.org/wiki/Category:Tunisia "Category:Tunisia")
   * [1956 establishments in Tunisia](https://en.wikipedia.org/wiki/Category:1956_establishments_in_Tunisia "Category:1956 establishments in Tunisia")
@@ -1215,7 +1193,7 @@ Hidden categories:
   * [Coordinates on Wikidata](https://en.wikipedia.org/wiki/Category:Coordinates_on_Wikidata "Category:Coordinates on Wikidata")
 
 
-  * This page was last edited on 28 November 2026, at 05:26 (UTC).
+  * This page was last edited on 2 December 2026, at 17:01 (UTC).
   * Page was rendered with [Parsoid](https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid "mw:Special:MyLanguage/Parsoid").
   * Text is available under the [Creative Commons Attribution-ShareAlike 4.0 License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License); additional terms may apply. By using this site, you agree to the [Terms of Use](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use) and [Privacy Policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy). Wikipedia® is a registered trademark of the [Wikimedia Foundation, Inc.](https://wikimediafoundation.org/), a non-profit organization.
 

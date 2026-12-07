@@ -1,9 +1,9 @@
 {
   "source": "wiki_tax_5",
-  "crawled_at": "2026-11-30",
+  "crawled_at": "2026-12-07",
   "taux": {
     "rs": {
-      "taux": "2.5%, 58.88%, 60,00%, 380%, 55%",
+      "taux": "2.5%, 70.17%, 47.87%, 380%, 55%",
       "label": "Retenues à la source",
       "type": "rs"
     }

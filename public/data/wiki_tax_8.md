@@ -3327,9 +3327,7 @@ French pronunciation:
 akademi
 fʁɑ̃sɛːz
 ]
-), written as
-Académie française
-in French, also colloquially known as the
+), also colloquially known as the
 French Academy
 in English, is the principal
 French
@@ -3631,7 +3629,8 @@ citation needed
 Many notable French writers have not become members of the
 Académie Française
 . In 1855, the writer
-Arsène Hou
+Arsène Houssaye
+devised the expression "forty-first
 
 ---
 
@@ -3779,9 +3778,7 @@ French pronunciation:
 akademi
 fʁɑ̃sɛːz
 ]
-), written as
-Académie française
-in French, also colloquially known as the
+), also colloquially known as the
 French Academy
 in English, is the principal
 French
@@ -4083,4 +4080,5 @@ citation needed
 Many notable French writers have not become members of the
 Académie Française
 . In 1855, the writer
-Arsène Hou
+Arsène Houssaye
+devised the expression "forty-first

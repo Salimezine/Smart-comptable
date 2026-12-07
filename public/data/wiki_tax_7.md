@@ -636,7 +636,7 @@ Unreferenced
 }
 –  typically placed by the code you would see when wikitext (source) editing:
 {{Unreferenced|date=
-November
+December
 2026
 }}
 .
@@ -676,7 +676,7 @@ scholar
 ·
 JSTOR
 (
-November 2026
+December 2026
 )
 (
 Learn how and when to remove this message
@@ -945,7 +945,9 @@ Arab world
 [
 5
 ]
-The Husainid dynasty continued to rule Tunisia, even after the establishment of the French protectorate in 1881, and remained in existence until the republic was declared on 25 July 1957, one year after independence.
+The Husainid dynasty continued to rule Tunisia, even after the establishment of the French protectorate in 1881, and remained in existence until the republic was declared on 25 July 1957, one year after
+independence
+.
 History
 [
 edit
