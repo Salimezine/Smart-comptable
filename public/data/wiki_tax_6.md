@@ -1303,14 +1303,14 @@ Gini
 ]
 medium inequality
 HDI
-(2023)
+(2025)
 0.746
 [
 23
 ]
 high
 (
-105th
+106th
 )
 Currency
 Tunisian dinar

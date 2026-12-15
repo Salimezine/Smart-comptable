@@ -28,10 +28,12 @@ Text
 Standard
 Large
 
-This page always uses small font size
+
+This page always uses small font size.
 Width
   * Standard
 Wide
+
 
 The content is as wide as possible for your browser window.
 Color 
@@ -39,17 +41,40 @@ Color
 Light
 Dark
 
+
 This page is always in light mode.
-  * [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [Donate](https://donate.wikimedia.org/?wmf_source=tooltipOnBannerClose&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
   * [Create account](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Tunisia "You are encouraged to create an account and log in; however, it is not mandatory")
   * [Log in](https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Tunisia "You're encouraged to log in; however, it's not mandatory. \[alt-o\]")
 
 
-  * [ Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [ Donate](https://donate.wikimedia.org/?wmf_source=tooltipOnBannerClose&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
   * [ Create account](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Tunisia "You are encouraged to create an account and log in; however, it is not mandatory")
   * [ Log in](https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Tunisia "You're encouraged to log in; however, it's not mandatory. \[alt-o\]")
 
 
+The internet is changing. 
+December 15: An important update for readers in the United States. 
+Thank you for visiting Wikipedia this Tuesday, December 15. This year, because more people are relying on AI for answers, Wikipedia is seeing fewer visitors—and fewer new readers. You only had a small chance of seeing our message. We have just a few seconds to make our case for why you should donate, so here goes. 
+Like public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don't run ads here or put knowledge behind a paywall. Wikipedia is here to satisfy your curiosity and give you the facts you need. 
+Wikipedia is free to use, but not free to provide. An unprecedented rise in hardware costs is making the essential equipment needed to keep Wikipedia available to everyone much more expensive. Your donation helps our nonprofit meet those costs and ensures we're prepared for the future. Please donate today. Thank you. 
+**Please select an amount ( USD)**. The average donation in the United States is around $13. Many first-time donors give less. If you've never given, all that matters is that you're choosing to stand up for free, open information. For that, you have our gratitude.
+$3.25 $15 💝 $25 $50 $100 $250 $500 Other 
+Maybe later 
+[Problems donating?](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#problems-donating) | [Frequently asked questions](https://wikimediafoundation.org/give/donor-frequently-asked-questions/) | [Where your donation goes](https://en.wikipedia.org/wiki/Tunisia) | [Other ways to give](https://wikimediafoundation.org/give/#ways-to-give) | [I already donated](https://en.wikipedia.org/wiki/Tunisia)
+Sorry to interrupt, but we can't show this to everyone. In fact, only a small fraction will see it. Please, donate $3.25. 
+No, but maybe later when I have more time Yes, I'll donate $3.25
+Send me an email Send me a text message
+Email address Submit
+Please enter a valid email address i.e. name@domain.com 
+We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en). The Wikimedia Foundation is a nonprofit, [tax-exempt organization](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en) and to sharing your information with the Wikimedia Foundation and its service providers in the U.S. and elsewhere. The Wikimedia Foundation is a recognized [public welfare institution (ANBI)](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Donor_privacy_policy?uselang=en) and to sharing your information with the [Wikimedia Foundation](https://wikimediafoundation.org/give/donor-frequently-asked-questions/#tax-deductibility) and its service providers in the USA and elsewhere. Donations to the Wikimedia Foundation are likely not tax-deductible outside the USA.
+Mobile phone number Submit
+Please enter a valid phone number e.g. (201) 555-0123 
+Please check the box to consent to receive messages. 
+By participating, you consent to receive recurring updates through automated text messages from Wikimedia to the phone number you provide. Message frequency varies. For text messages, Msg&Data rates may apply. Text STOP to cancel or HELP for help. [Terms of Service and Privacy Policy.](https://foundation.wikimedia.org/wiki/Policy:Donor_SMS_Supplementary_Terms)
+Thank you! We will send you a reminder. 
+You can donate at any time from this menu. 
+[ ![](https://upload.wikimedia.org/wikipedia/donate/7/73/Badge-daf.png) Donor-Advised Fund (DAF) Unlock tax benefits by directing your donation via your Donor-Advised Fund (DAF) ](https://wikimediafoundation.org/give/donor-advised-funds/) [ ![](https://upload.wikimedia.org/wikipedia/donate/a/ad/Badge-ira.png) Individual Retirement Account (IRA) Qualified Charitable Distributions from a tax efficient eligible IRA ](https://wikimediafoundation.org/give/individual-retirement-account/) [ ![](https://upload.wikimedia.org/wikipedia/donate/d/de/Badge-workplace-giving.png) Workplace Giving Involve your employer and increase the impact of your donation ](https://wikimediafoundation.org/give/workplace-giving/) [ ![](https://upload.wikimedia.org/wikipedia/donate/e/ed/WP20Symbols_MediaWiki.svg) Try Editing Wikipedia Editing Wikipedia is easier than you might think! You will get suggestions and help as you start. ](https://en.wikipedia.org/wiki/Special:CreateAccount?campaign=wtg-enUS-2025)
 ## Contents
 move to sidebar hide
   * [ (Top) ](https://en.wikipedia.org/wiki/Tunisia)
@@ -193,7 +218,7 @@ move to sidebar hide
   * [客家語 / Hak-kâ-ngî](https://hak.wikipedia.org/wiki/Tunisia "Tunisia – Hakka Chinese")
   * [Hawaiʻi](https://haw.wikipedia.org/wiki/Tunisia "Tunisia – Hawaiian")
   * [עברית](https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A0%D7%99%D7%A1%D7%99%D7%94 "תוניסיה – Hebrew")
-  * [हिन्दी](https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A5%82%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%80%E0%A4%AF%E0%A4%BE "तूनिसीया – Hindi")
+  * [हिन्दी](https://hi.wikipedia.org/wiki/%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A5%80%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE "ट्यूनीशिया – Hindi")
   * [Fiji Hindi](https://hif.wikipedia.org/wiki/Tunisia "Tunisia – Fiji Hindi")
   * [Hrvatski](https://hr.wikipedia.org/wiki/Tunis "Tunis – Croatian")
   * [Hornjoserbsce](https://hsb.wikipedia.org/wiki/Tuneziska "Tuneziska – Upper Sorbian")
@@ -398,13 +423,13 @@ General
   * [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Tunisia "List of all English Wikipedia pages containing links to this page \[alt-j\]")
   * [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Tunisia "Recent changes in pages linked from this page \[alt-k\]")
   * [Upload file](https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard "Upload files \[alt-u\]")
-  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1389249215 "Permanent link to this revision of this page")
+  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1391318801 "Permanent link to this revision of this page")
   * [Page information](https://en.wikipedia.org/w/index.php?title=Tunisia&action=info "More information about this page")
-  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tunisia&id=1389249215&wpFormIdentifier=titleform "Information on how to cite this page")
+  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tunisia&id=1391318801&wpFormIdentifier=titleform "Information on how to cite this page")
   * [Get shortened URL](https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTunisia)
   * [Switch to legacy parser](https://en.wikipedia.org/w/index.php?title=Tunisia&useparsoid=0)
-  * [Expand all](https://en.wikipedia.org/wiki/Tunisia "Expand all collapsible elements on the current page")
   * [Edit interlanguage links](https://www.wikidata.org/wiki/Special:EntityPage/Q948#sitelinks-wikipedia "Edit interlanguage links")
+  * [Expand all](https://en.wikipedia.org/wiki/Tunisia "Expand all collapsible elements on the current page")
 
 
 Print/export 
@@ -494,8 +519,8 @@ _al-Jumhūriyyah at-Tūnisiyyah_
 | • Per capita  |  ![Increase](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Increase2.svg/20px-Increase2.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) $4,530[[21]](https://en.wikipedia.org/wiki/Tunisia#cite_note-WEOD2504-22) ([121st](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_\(nominal\)_per_capita "List of countries by GDP \(nominal\) per capita"))  |  
 |  [Gini](https://en.wikipedia.org/wiki/Gini_coefficient "Gini coefficient") (2021)  |  ![Positive decrease](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Decrease_Positive.svg/20px-Decrease_Positive.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) 33.7[[22]](https://en.wikipedia.org/wiki/Tunisia#cite_note-23)  
 medium inequality  |  
-|  [HDI](https://en.wikipedia.org/wiki/Human_Development_Index "Human Development Index") (2023)  |  ![Increase](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Increase2.svg/20px-Increase2.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) 0.746[[23]](https://en.wikipedia.org/wiki/Tunisia#cite_note-24)  
-high ([105th](https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index "List of countries by Human Development Index"))  |  
+|  [HDI](https://en.wikipedia.org/wiki/Human_Development_Index "Human Development Index") (2025)  |  ![Increase](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Increase2.svg/20px-Increase2.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) 0.746[[23]](https://en.wikipedia.org/wiki/Tunisia#cite_note-24)  
+high ([106th](https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index "List of countries by Human Development Index"))  |  
 | Currency  |  [Tunisian dinar](https://en.wikipedia.org/wiki/Tunisian_dinar "Tunisian dinar") ([TND](https://en.wikipedia.org/wiki/ISO_4217 "ISO 4217"))  |  
 | Time zone  |  [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time "Coordinated Universal Time")+1 ([CET](https://en.wikipedia.org/wiki/Central_European_Time "Central European Time"))  |  
 | Date format  | dd/mm/yyyy  |  
@@ -804,7 +829,7 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
   20. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-21 "Jump up") ["National Institute of Statistics"](https://www.ins.tn/en/enquetes/population-and-housing-census-2024).
   21. [1](https://en.wikipedia.org/wiki/Tunisia#cite_ref-WEOD2504_22-0) [2](https://en.wikipedia.org/wiki/Tunisia#cite_ref-WEOD2504_22-1) [3](https://en.wikipedia.org/wiki/Tunisia#cite_ref-WEOD2504_22-2) [4](https://en.wikipedia.org/wiki/Tunisia#cite_ref-WEOD2504_22-3) ["World Economic Outlook Database, April 2025"](https://www.imf.org/en/Publications/WEO/weo-database/2025/april).
   22. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-23 "Jump up") ["GINI index"](http://data.worldbank.org/indicator/SI.POV.GINI/). World Bank. Retrieved 19 January 2013.
-  23. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-24 "Jump up") [_Human Development Report 2025 - A matter of choice: People and possibilities in the age of AI_](https://web.archive.org/web/20250506064128/https://hdr.undp.org/content/human-development-report-2025). United Nations Development Programme. 6 May 2025. Archived from [the original](https://hdr.undp.org/content/human-development-report-2025) on 6 May 2025. Retrieved 6 May 2025.
+  23. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-24 "Jump up") ["Human Development Report 2026"](https://hdr.undp.org/system/files/documents/national-report-document/hdr26standaloneoverviewen.pdf) (PDF). _[United Nations Development Programme](https://en.wikipedia.org/wiki/United_Nations_Development_Programme "United Nations Development Programme")_. 1 December 2026. Retrieved 1 December 2026.
   24. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-iana_25-0 "Jump up") ["Report on the Delegation of تونس"](https://web.archive.org/web/20120531054928/https://www.iana.org/reports/2010/tunis-report-16jul2010.html). Internet Corporation for Assigned Names and Numbers. 2010. Archived from [the original](https://www.iana.org/reports/2010/tunis-report-16jul2010.html) on 31 May 2012. Retrieved 8 November 2010.
   25. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-26 "Jump up") Wells, John C. (2008), _Longman Pronunciation Dictionary_ (3rd ed.), Longman, [ISBN](https://en.wikipedia.org/wiki/ISBN_\(identifier\) "ISBN \(identifier\)") [978-1-4058-8118-0](https://en.wikipedia.org/wiki/Special:BookSources/978-1-4058-8118-0 "Special:BookSources/978-1-4058-8118-0")
   26. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-29 "Jump up") ["Embassy of the Republic of Tunisia"](https://www.tunisianembassy.org/). Embassy of the Republic of Tunisia. Retrieved 30 September 2021.
@@ -990,7 +1015,7 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
   206. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-212 "Jump up") ["Tunisia Energy Situation"](https://energypedia.info/wiki/Tunisia_Energy_Situation). _energypedia.info_.
   207. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-213 "Jump up") [Production de l'électricité en Tunisie](https://web.archive.org/web/20190808035301/http://www.oitsfax.org/files/AApresentationHDR20140323.pdf). oitsfax.org
   208. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-JMP_214-0 "Jump up") [World Health Organization](https://en.wikipedia.org/wiki/World_Health_Organization "World Health Organization"); UNICEF. ["Joint Monitoring Programme for Drinking Water Supply and Sanitation"](https://web.archive.org/web/20080216075751/http://www.wssinfo.org/). Archived from [the original](https://www.wssinfo.org) on 16 February 2008. Retrieved 27 December 2012.
-  209. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-PSP_215-0 "Jump up") (in French) Ministère du Developpement et de la Cooperation Internationale, Banque Mondiale et Programme "Participation Privee dans les infrastructures mediterreeanees" (PPMI): ["Étude sur la participation privée dans les infrastructures en Tunisie"](http://www-wds.worldbank.org/external/default/main?pagePK=64193027&piPK=64187937&theSitePK=523679&menuPK=64187510&searchMenuPK=64187283&theSitePK=523679&entityID=000012009_20041201140320&searchMenuPK=64187283&theSitePK=523679). [Archived](https://web.archive.org/web/20120305195148/http://www-wds.worldbank.org/external/default/main?pagePK=64193027&piPK=64187937&theSitePK=523679&menuPK=64187510&searchMenuPK=64187283&theSitePK=523679&entityID=000012009_20041201140320&searchMenuPK=64187283&theSitePK=523679) 5 March 2012 at the [Wayback Machine](https://en.wikipedia.org/wiki/Wayback_Machine "Wayback Machine"), Volume III, 2004, accessed on 21 March 2010
+  209. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-PSP_215-0 "Jump up") ["Étude sur la participation privée dans les infrastructures en Tunisie"](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/414381468760781906). _Ministère du Developpement et de la Cooperation Internationale, Banque Mondiale et Programme "Participation Privee dans les infrastructures mediterreeanees" (PPMI)_ (in French). 2004. [Archived](https://web.archive.org/web/20120305195148/http://www-wds.worldbank.org/external/default/main?pagePK=64193027&piPK=64187937&theSitePK=523679&menuPK=64187510&searchMenuPK=64187283&theSitePK=523679&entityID=000012009_20041201140320&searchMenuPK=64187283&theSitePK=523679) from the original on 5 March 2012. Retrieved 21 March 2010.
   210. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-SONEDE_Chiffres_216-0 "Jump up") ["Chiffres clés"](https://web.archive.org/web/20131202193502/http://www.sonede.com.tn/index.php?id=43). SONEDE. Archived from [the original](http://www.sonede.com.tn/index.php?id=43) on 2 December 2013. Retrieved 27 December 2013.
   211. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-217 "Jump up") [_Owen's Commerce & Travel and International Register_](https://books.google.com/books?id=EkYjAQAAMAAJ). Owen's Commerce & Travel Limited. 1964. p. 273. Retrieved 7 January 2018.
   212. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-218 "Jump up") Turchi, C.; Buscemi, L; Giacchino, E.; Onofri, V.; Fendt, L; Parson, W.; Tagliabracci, A. (2009). "Polymorphisms of mtDNA control region in Tunisian and Moroccan populations: An enrichment of forensic mtDNA databases with Northern Africa data". _Forensic Science International: Genetics_. **3** (3): 166–172. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1016/j.fsigen.2009.01.014](https://doi.org/10.1016%2Fj.fsigen.2009.01.014). [PMID](https://en.wikipedia.org/wiki/PMID_\(identifier\) "PMID \(identifier\)") [19414164](https://pubmed.ncbi.nlm.nih.gov/19414164).
@@ -1057,9 +1082,9 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
   273. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-hzreal_279-0 "Jump up") ["2009, l'année des rendez-vous culturels importants"](http://www.realites.com.tn/home/Realites-Lire-Article?=&a=1085258), _Réalités_ , 18 November 2008 [_[dead link](https://en.wikipedia.org/wiki/Wikipedia:Link_rot "Wikipedia:Link rot")_]
   274. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-280 "Jump up") Badri, Balghis (15 February 2017). _Women's Activism in Africa: Struggles for Rights and Representation_. Zed Books. p. 8. [ISBN](https://en.wikipedia.org/wiki/ISBN_\(identifier\) "ISBN \(identifier\)") [978-1-78360-911-6](https://en.wikipedia.org/wiki/Special:BookSources/978-1-78360-911-6 "Special:BookSources/978-1-78360-911-6").
   275. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-281 "Jump up") Davis, Ruth (October 1996). "The art/popular music paradigm and the Tunisian _Ma'lūf_ ". _Popular Music_. **15** (3). [Cambridge University Press](https://en.wikipedia.org/wiki/Cambridge_University_Press "Cambridge University Press"): 313–323. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1017/S0261143000008308](https://doi.org/10.1017%2FS0261143000008308). [JSTOR](https://en.wikipedia.org/wiki/JSTOR_\(identifier\) "JSTOR \(identifier\)") [931332](https://www.jstor.org/stable/931332). [S2CID](https://en.wikipedia.org/wiki/S2CID_\(identifier\) "S2CID \(identifier\)") [193235351](https://api.semanticscholar.org/CorpusID:193235351).
-  276. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-282 "Jump up") ["Carthage Film Festival prepares to launch"](http://www.magharebia.com/cocoon/awi/xhtml1/en_GB/features/awi/features/2008/10/20/feature-02). Magharebia. 20 October 2008. Retrieved 11 September 2009.
+  276. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-282 "Jump up") ["Carthage Film Festival prepares to launch"](https://web.archive.org/web/20081211172138/http://www.magharebia.com/cocoon/awi/xhtml1/en_GB/features/awi/features/2008/10/20/feature-02). Magharebia. 20 October 2008. Archived from [the original](http://www.magharebia.com/cocoon/awi/xhtml1/en_GB/features/awi/features/2008/10/20/feature-02) on 11 December 2008. Retrieved 11 September 2009.
   277. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-283 "Jump up") ["Le Carnaval d'Aoussou à Sousse, Tunisie"](https://www.voyage-tunisie.info/carnaval-daoussou-a-sousse-tunisie/). 2 July 2017.
-  278. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-284 "Jump up") Houda Trabelsi (5 October 2010). ["Shems FM hits Tunisia airwaves"](http://www.magharebia.com/cocoon/awi/xhtml1/en_GB/features/awi/features/2010/10/05/feature-02). Magharebia.com. Retrieved 19 January 2013.
+  278. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-284 "Jump up") Houda Trabelsi (5 October 2010). ["Shems FM hits Tunisia airwaves"](https://web.archive.org/web/20210418190713/http://www.magharebia.com/cocoon/awi/xhtml1/en_GB/features/awi/features/2010/10/05/feature-02). Magharebia.com. Archived from [the original](http://www.magharebia.com/cocoon/awi/xhtml1/en_GB/features/awi/features/2010/10/05/feature-02) on 18 April 2021. Retrieved 19 January 2013.
   279. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-285 "Jump up") ["Television TV in Tunisia"](https://web.archive.org/web/20121030143827/http://www.tunispro.net/tunisia/tv-in-tunisia.htm). TunisPro. Archived from [the original](http://www.tunispro.net/tunisia/tv-in-tunisia.htm) on 30 October 2012. Retrieved 19 January 2013.
   280. [↑](https://en.wikipedia.org/wiki/Tunisia#cite_ref-286 "Jump up") ["Presse et communication en Tunisie"](https://web.archive.org/web/20120319175508/http://www.tunisie.com/media/) (in French). Tunisie.com. Archived from [the original](http://www.tunisie.com/media/) on 19 March 2012. Retrieved 19 January 2013.
   281. [1](https://en.wikipedia.org/wiki/Tunisia#cite_ref-freedomhouse.org_287-0) [2](https://en.wikipedia.org/wiki/Tunisia#cite_ref-freedomhouse.org_287-1) ["Tunisia"](https://web.archive.org/web/20190421134753/https://freedomhouse.org/report/freedom-press/2015/tunisia). 23 April 2015. Archived from [the original](https://freedomhouse.org/report/freedom-press/2015/tunisia) on 21 April 2019. Retrieved 24 December 2015.
@@ -1133,7 +1158,7 @@ Throughout the years 2021 to 2023, tennis saw a spike of popularity in Tunisia a
 | --- |  
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WMA_button2b.png/20px-WMA_button2b.png) WikiMiniAtlas
 [34°N 9°E﻿ / ﻿34°N 9°E﻿ / 34; 9](https://geohack.toolforge.org/geohack.php?pagename=Tunisia&params=34_N_9_E_scale:5000000)
-Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1389249215](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1389249215)"
+Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1391318801](https://en.wikipedia.org/w/index.php?title=Tunisia&oldid=1391318801)"
 [Categories](https://en.wikipedia.org/wiki/Help:Category "Help:Category"): 
   * [Tunisia](https://en.wikipedia.org/wiki/Category:Tunisia "Category:Tunisia")
   * [1956 establishments in Tunisia](https://en.wikipedia.org/wiki/Category:1956_establishments_in_Tunisia "Category:1956 establishments in Tunisia")
@@ -1193,7 +1218,7 @@ Hidden categories:
   * [Coordinates on Wikidata](https://en.wikipedia.org/wiki/Category:Coordinates_on_Wikidata "Category:Coordinates on Wikidata")
 
 
-  * This page was last edited on 2 December 2026, at 17:01 (UTC).
+  * This page was last edited on 13 December 2026, at 16:22 (UTC).
   * Page was rendered with [Parsoid](https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid "mw:Special:MyLanguage/Parsoid").
   * Text is available under the [Creative Commons Attribution-ShareAlike 4.0 License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License); additional terms may apply. By using this site, you agree to the [Terms of Use](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use) and [Privacy Policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy). Wikipedia® is a registered trademark of the [Wikimedia Foundation, Inc.](https://wikimediafoundation.org/), a non-profit organization.
 

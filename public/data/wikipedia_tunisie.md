@@ -25,16 +25,19 @@ Taille du texte
 Standard
 Grande
 
+
 Cette page utilise toujours une petite taille de police
 Largeur
   * Standard
 Large
+
 
 Le contenu est aussi large que possible pour la fenêtre de votre navigateur.
 Couleur (bêta)
   * Automatique
 Clair
 Sombre
+
 
 Cette page est toujours en mode clair.
   * [Faire un don](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=fr.wikipedia.org&uselang=fr)
@@ -200,7 +203,7 @@ déplacer vers la barre latérale masquer
   * [客家語 / Hak-kâ-ngî](https://hak.wikipedia.org/wiki/Tunisia "Tunisia – hakka")
   * [Hawaiʻi](https://haw.wikipedia.org/wiki/Tunisia "Tunisia – hawaïen")
   * [עברית](https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A0%D7%99%D7%A1%D7%99%D7%94 "תוניסיה – hébreu")
-  * [हिन्दी](https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A5%82%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%80%E0%A4%AF%E0%A4%BE "तूनिसीया – hindi")
+  * [हिन्दी](https://hi.wikipedia.org/wiki/%E0%A4%9F%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A5%80%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE "ट्यूनीशिया – hindi")
   * [Fiji Hindi](https://hif.wikipedia.org/wiki/Tunisia "Tunisia – hindi fidjien")
   * [Hrvatski](https://hr.wikipedia.org/wiki/Tunis "Tunis – croate")
   * [Hornjoserbsce](https://hsb.wikipedia.org/wiki/Tuneziska "Tuneziska – haut-sorabe")
@@ -405,9 +408,9 @@ Général
   * [Pages liées](https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Pages_li%C3%A9es/Tunisie "Liste des pages liées qui pointent sur celle-ci \[alt-j\]")
   * [Suivi des pages liées](https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Suivi_des_liens/Tunisie "Liste des modifications récentes des pages appelées par celle-ci \[alt-k\]")
   * [Téléverser un fichier](https://fr.wikipedia.org/wiki/Aide:Importer_un_fichier "Téléverser des fichiers \[alt-u\]")
-  * [Lien permanent](https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=241842405 "Adresse permanente de cette version de cette page")
+  * [Lien permanent](https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=242208390 "Adresse permanente de cette version de cette page")
   * [Informations sur la page](https://fr.wikipedia.org/w/index.php?title=Tunisie&action=info "Davantage d’informations sur cette page")
-  * [Citer cette page](https://fr.wikipedia.org/w/index.php?title=Sp%C3%A9cial:Citer&page=Tunisie&id=241842405&wpFormIdentifier=titleform "Informations sur la manière de citer cette page")
+  * [Citer cette page](https://fr.wikipedia.org/w/index.php?title=Sp%C3%A9cial:Citer&page=Tunisie&id=242208390&wpFormIdentifier=titleform "Informations sur la manière de citer cette page")
   * [Obtenir l'URL raccourcie](https://fr.wikipedia.org/w/index.php?title=Sp%C3%A9cial:UrlShortener&url=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FTunisie)
   * [Utiliser l'ancien analyseur](https://fr.wikipedia.org/w/index.php?title=Tunisie&useparsoid=0)
   * [Tout développer](https://fr.wikipedia.org/wiki/Tunisie "Développer tous les éléments réductibles de la page actuelle")
@@ -1290,7 +1293,7 @@ Article détaillé : [Fêtes et jours fériés en Tunisie](https://fr.wikipedia.
   344. [1](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-costume_346-0) [2](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-costume_346-1) « [Costume traditionnel](https://web.archive.org/web/20080216170742/http://www.artisanat.nat.tn/site/fr/article.php?id_article=36) », sur _artisanat.nat.tn_ (version du 16 février 2008 sur [archive.org](https://fr.wikipedia.org/wiki/Internet_Archive "Internet Archive")).
   345. [1](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-cuir_347-0) [2](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-cuir_347-1) « [Portail national de l'artisanat tunisien](https://web.archive.org/web/20080330022655/http://www.artisanat.nat.tn/site/fr/article.php?id_article=37) », sur _artisanat.nat.tn_ (version du 30 mars 2008 sur [archive.org](https://fr.wikipedia.org/wiki/Internet_Archive "Internet Archive")).
   346. [↑](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-348 "Revenir plus haut") Pierre-Yves Mercier, Vincent Noyoux et [Fawzia Zouari](https://fr.wikipedia.org/wiki/Fawzia_Zouari "Fawzia Zouari"), GEOGuide Tunisie, Paris, Gallimard Loisirs, 2010, 408 p. ([ISBN](https://fr.wikipedia.org/wiki/International_Standard_Book_Number "International Standard Book Number") [978-2742426379](https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2742426379 "Spécial:Ouvrages de référence/978-2742426379")), p. 407.
-  347. [↑](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-350 "Revenir plus haut") « [Jasmin d'hiver](http://www.aujardin.info/plantes/jasmin_hiver.php) [[archive](https://archive.wikiwix.com/cache/?url=http%3A%2F%2Fwww.aujardin.info%2Fplantes%2Fjasmin_hiver.php "archive sur Wikiwix")] », sur aujardin.info (consulté le 18 janvier 2019).
+  347. [↑](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-350 "Revenir plus haut") « [Jasmin d'hiver](https://web.archive.org/web/20190428202812/http://www.aujardin.info/plantes/jasmin_hiver.php) », sur _aujardin.info_ (version du 28 avril 2019 sur [archive.org](https://fr.wikipedia.org/wiki/Internet_Archive "Internet Archive")).
   348. [1](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-festival_351-0) [2](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-festival_351-1) « Festivals d'été en Tunisie : c'est l'heure du choix », _[La Presse de Tunisie](https://fr.wikipedia.org/wiki/La_Presse_de_Tunisie "La Presse de Tunisie")_ ,‎ 13 juin 2025 ([ISSN](https://fr.wikipedia.org/wiki/International_Standard_Serial_Number "International Standard Serial Number") [0330-9991](https://portal.issn.org/resource/ISSN/0330-9991), [lire en ligne](https://www.lapresse.tn/2025/06/13/festivals-dete-en-tunisie-cest-lheure-du-choix/) [[archive](https://archive.wikiwix.com/cache/?url=https%3A%2F%2Fwww.lapresse.tn%2F2025%2F06%2F13%2Ffestivals-dete-en-tunisie-cest-lheure-du-choix%2F "archive sur Wikiwix")], consulté le 28 février 2026).
   349. [↑](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-352 "Revenir plus haut") « Retour aux sources et décloisonnement des espaces », _[La Presse de Tunisie](https://fr.wikipedia.org/wiki/La_Presse_de_Tunisie "La Presse de Tunisie")_ ,‎ 8 février 2019 ([ISSN](https://fr.wikipedia.org/wiki/International_Standard_Serial_Number "International Standard Serial Number") [0330-9991](https://portal.issn.org/resource/ISSN/0330-9991), [lire en ligne](https://www.turess.com/fr/lapresse/159328) [[archive](https://archive.wikiwix.com/cache/?url=https%3A%2F%2Fwww.turess.com%2Ffr%2Flapresse%2F159328 "archive sur Wikiwix")], consulté le 28 février 2026).
   350. [↑](https://fr.wikipedia.org/wiki/Tunisie#cite_ref-353 "Revenir plus haut") Asma Drissi, « Sicca Jazz 2026 : le jazz comme boussole, Le Kef comme territoire », _[La Presse de Tunisie](https://fr.wikipedia.org/wiki/La_Presse_de_Tunisie "La Presse de Tunisie")_ ,‎ 2 février 2026 ([ISSN](https://fr.wikipedia.org/wiki/International_Standard_Serial_Number "International Standard Serial Number") [0330-9991](https://portal.issn.org/resource/ISSN/0330-9991), [lire en ligne](https://www.lapresse.tn/2026/02/02/sicca-jazz-2026-le-jazz-comme-boussole-le-kef-comme-territoire/) [[archive](https://archive.wikiwix.com/cache/?url=https%3A%2F%2Fwww.lapresse.tn%2F2026%2F02%2F02%2Fsicca-jazz-2026-le-jazz-comme-boussole-le-kef-comme-territoire%2F "archive sur Wikiwix")], consulté le 28 février 2026).
@@ -2037,7 +2040,7 @@ de plein droit](https://fr.wikipedia.org/wiki/%C3%89tats_et_gouvernements_partic
 Cet article est reconnu comme « [article de qualité](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Contenus_de_qualit%C3%A9 "Wikipédia:Contenus de qualité") » depuis sa [version du 6 décembre 2006](https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=12327472) ([comparer avec la version actuelle](https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=12327472&diff=cur)).   
 Pour toute information complémentaire, consulter sa [page de discussion](https://fr.wikipedia.org/wiki/Discussion:Tunisie "Discussion:Tunisie") et le [vote l'ayant promu](https://fr.wikipedia.org/wiki/Discussion:Tunisie/Article_de_qualit%C3%A9 "Discussion:Tunisie/Article de qualité").
 La version du 6 décembre 2006 de cet article a été reconnue comme « **article de qualité** », c'est-à-dire qu'elle répond à des critères de qualité concernant le style, la clarté, la pertinence, la citation des sources et l'illustration.
-Ce document provient de « [https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=241842405](https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=241842405) ».
+Ce document provient de « [https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=242208390](https://fr.wikipedia.org/w/index.php?title=Tunisie&oldid=242208390) ».
 [Catégorie](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Accueil "Catégorie:Accueil") : 
   * [Tunisie](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Tunisie "Catégorie:Tunisie")
 
@@ -2105,7 +2108,7 @@ Catégories cachées :
   * [Page avec des cartes](https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Page_avec_des_cartes "Catégorie:Page avec des cartes")
 
 
-  * La dernière modification de cette page a été faite le 1 décembre 2026 à 14:42.
+  * La dernière modification de cette page a été faite le 12 décembre 2026 à 10:15.
   * La page a été rendue avec [Parsoid](https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid "mw:Special:MyLanguage/Parsoid").
   * [Droit d'auteur](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Citation_et_r%C3%A9utilisation_du_contenu_de_Wikip%C3%A9dia) : les textes sont disponibles sous [licence Creative Commons attribution, partage dans les mêmes conditions](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) ; d’autres conditions peuvent s’appliquer. Voyez les [conditions d’utilisation](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/fr) pour plus de détails, ainsi que les [crédits graphiques](https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Cr%C3%A9dits_graphiques). En cas de réutilisation des textes de cette page, voyez [comment citer les auteurs et mentionner la licence](https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Citer/Tunisie "Spécial:Citer/Tunisie").  
 Wikipedia® est une marque déposée de la [Wikimedia Foundation, Inc.](https://wikimediafoundation.org/), organisation de bienfaisance régie par le paragraphe [501(c)(3)](https://fr.wikipedia.org/wiki/501c) du code fiscal des États-Unis.  

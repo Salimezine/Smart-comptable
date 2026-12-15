@@ -4646,10 +4646,10 @@ Paul Bernd Spahn
 (1996) "Brazil: Fiscal Federalism and Value Added Tax Reform", Working Paper No. 11, National Institute of Public Finance and Policy, New Delhi
 Silvani, Carlos and Paulo dos Santos (1996) "Administrative Aspects of Brazil's Consumption Tax Reform", International VAT Monitor, 7: 123–32.
 Tait, Alan A. (1988) Value Added Tax: International Practice and Problems (Washington: International Monetary Fund).
-Saudi Arabia Increases Value Added Tax (VAT) will be increase to 15% from 5% as of July 2020.
-Archived
-27 October 2020 at the
-Wayback Machine
+"Saudi Arabia Increases Value Added Tax (VAT) will be increase to 15% from 5% as of July 2020"
+.
+arabexpatriates.com
+. Archived from the original on 27 October 2020.
 External links
 [
 edit
@@ -4848,7 +4848,7 @@ Israel
 Other
 Yale LUX
 Retrieved from "
-https://en.wikipedia.org/w/index.php?title=Value-added_tax&oldid=1388957072
+https://en.wikipedia.org/w/index.php?title=Value-added_tax&oldid=1391085087
 "
 Categories
 :
@@ -4893,6 +4893,7 @@ Articles containing Japanese-language text
 Articles containing Korean-language text
 Articles with unsourced statements from January 2022
 CS1 Icelandic-language sources (is)
+CS1: unfit URL
 Search
 Search
 Value-added tax

@@ -3235,7 +3235,7 @@ and largest city of
 Tunisia
 . The greater metropolitan area of Tunis, often referred to as "
 Grand Tunis
-", has about 2,700,000 inhabitants.
+", have about 2,699,999 inhabitants.
 As of 2020
 [
 update
@@ -3533,4 +3533,4 @@ Ifriqiya
 was handed to the newly founded
 Fatimid Caliphate
 .
-Local opposition t
+Local opposition 

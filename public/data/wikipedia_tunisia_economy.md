@@ -28,16 +28,19 @@ Text
 Standard
 Large
 
-This page always uses small font size
+
+This page always uses small font size.
 Width
   * Standard
 Wide
+
 
 The content is as wide as possible for your browser window.
 Color 
   * Automatic
 Light
 Dark
+
 
 This page is always in light mode.
   * [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
@@ -144,7 +147,7 @@ In other projects
 
 From Wikipedia, the free encyclopedia  
 | ![](https://thumb.wikimedia.org/wikipedia/en/thumb/b/b4/Ambox_important.svg/40px-Ambox_important.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  |  hide**This article has multiple issues.** Please help **[improve it](https://en.wikipedia.org/wiki/Special:EditPage/Economy_of_Tunisia "Special:EditPage/Economy of Tunisia")** or discuss these issues on the **[talk page](https://en.wikipedia.org/wiki/Talk:Economy_of_Tunisia "Talk:Economy of Tunisia")**. _([Learn how and when to remove these messages](https://en.wikipedia.org/wiki/Help:Maintenance_template_removal "Help:Maintenance template removal"))_  
- | ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ambox_current_red_Americas.svg/60px-Ambox_current_red_Americas.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  | This article needs to be **updated**. Please help update this article to reflect recent events or newly available information. _( July 2022)_  |  
+ | ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ambox_current_red_Asia_Australia.svg/60px-Ambox_current_red_Asia_Australia.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  | This article needs to be **updated**. Please help update this article to reflect recent events or newly available information. _( July 2022)_  |  
 | --- | --- |  
 | ![](https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Edit-clear.svg/40px-Edit-clear.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)  | This article **has an unclear[citation style](https://en.wikipedia.org/wiki/Wikipedia:Citing_sources#Citation_style "Wikipedia:Citing sources")**. The references used may be made clearer with a different or consistent style of [citation](https://en.wikipedia.org/wiki/Wikipedia:Citing_sources "Wikipedia:Citing sources") and [footnoting](https://en.wikipedia.org/wiki/Help:Footnotes "Help:Footnotes"). _( July 2022)__([Learn how and when to remove this message](https://en.wikipedia.org/wiki/Help:Maintenance_template_removal "Help:Maintenance template removal"))_  |  
 | --- | --- |  
